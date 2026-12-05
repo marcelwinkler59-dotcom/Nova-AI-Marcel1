@@ -1,5 +1,5 @@
 'use strict';
-const prefix='nova-standalone-v1-', key=prefix+'20261205-1';
+const prefix='nova-standalone-v1-', key=prefix+'20261205-2';
 const shell=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(key).then(cache=>cache.addAll(shell))));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(prefix)&&k!==key).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
