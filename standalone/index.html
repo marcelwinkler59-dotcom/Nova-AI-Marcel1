@@ -14,19 +14,19 @@
 </style>
 </head>
 <body><main id="app"><div class="wrap">
-<header class="top"><div class="orb">✦</div><div><div class="brand">NOVA AI</div><div class="sub">Deine persönliche Assistenz · v0.2</div></div><div class="status">● LOKAL</div></header>
+<header class="top"><div class="orb">✦</div><div><div class="brand">NOVA AI</div><div class="sub">Deine persönliche Assistenz · v0.3</div></div><div class="status">● LOKAL</div></header>
 <section class="hero"><p>Eigenständig auf diesem Gerät. Kein HP erforderlich. <small id="offlineStatus">Offline-Installation nur über HTTPS.</small></p><h1>Hallo! Was möchtest du erledigen?</h1><p>Ein privater, lokaler Prototyp für Notizen, Aufgaben und sichere Automatisierungen. Kein Konto und keine externe KI-Verbindung.</p><div class="pills"><span class="pill">🔒 Lokal gespeichert</span><span class="pill">⚙ Regelbasiert</span><span class="pill">📴 Offline-fähig nach dem Laden</span></div></section>
 <nav class="nav" aria-label="Hauptnavigation"><button data-tab="home" class="active"><span class="ico">⌂</span>Übersicht</button><button data-tab="notes"><span class="ico">▤</span>Notizen</button><button data-tab="tasks"><span class="ico">☑</span>Aufgaben</button><button data-tab="chat"><span class="ico">✧</span>Chat</button><button data-tab="settings"><span class="ico">⚙</span>Mehr</button><button data-tab="genesis"><span class="ico">◉</span>GENESIS</button></nav>
 <section id="home" class="view"><div class="grid"><div class="card"><div class="label">Offene Aufgaben</div><div class="number" id="taskCount">0</div><div class="hint">Schritt für Schritt erledigen</div></div><div class="card"><div class="label">Gespeicherte Notizen</div><div class="number" id="noteCount">0</div><div class="hint">Bleiben auf diesem Gerät</div></div></div><div class="section-title">Schnellaktionen</div><div class="grid"><button onclick="showTab('notes')">＋ Notiz erstellen</button><button onclick="showTab('tasks')">☑ Aufgabe hinzufügen</button><button onclick="showTab('chat')">✧ NOVA fragen</button><button onclick="showTab('settings')">⚙ Regeln verwalten</button></div><div class="section-title">Deine Automatisierungen</div><div id="homeRules"></div><div class="notice">Hinweis: Der Chat in Version 0.1 nutzt lokale, regelbasierte Antworten. Er ist noch kein großes Sprachmodell und sendet keine Daten an einen KI-Dienst.</div></section>
 <section id="notes" class="view hide"><div class="section-title">Notizen</div><form id="noteForm"><input id="noteTitle" class="field" maxlength="100" placeholder="Titel der Notiz" required><textarea id="noteBody" class="field" maxlength="10000" placeholder="Was möchtest du festhalten?" required></textarea><div class="row"><button class="primary" type="submit">Notiz speichern</button><button type="button" id="exportNotes">Exportieren</button></div></form><input id="noteSearch" class="field" placeholder="⌕ Notizen durchsuchen"><div id="notesList"></div></section>
 <section id="tasks" class="view hide"><div class="section-title">Aufgaben</div><form id="taskForm"><input id="taskTitle" class="field" maxlength="180" placeholder="Was möchtest du erledigen?" required><div class="row"><select id="taskPriority" class="field"><option value="Normal">Normal</option><option value="Wichtig">Wichtig</option><option value="Später">Später</option></select><input id="taskDate" type="date" class="field" aria-label="Fälligkeitsdatum"></div><button class="primary" type="submit">＋ Aufgabe hinzufügen</button></form><div class="row" style="margin:12px 0"><button class="small" id="showOpen">Offen</button><button class="small" id="showAll">Alle</button></div><div id="tasksList"></div></section>
 <section id="chat" class="view hide"><div class="section-title">Mit ChatGPT weiterarbeiten <span class="muted">· online</span></div>
-<div class="card gpt"><p>NOVA sendet nichts automatisch. Prüfe deinen Text, kopiere ihn und füge ihn in ChatGPT ein. Für Dotty nimm deinen bisherigen Dotty-Chat.</p>
+<div class="card gpt"><p>Prüfe deine Vorschau und tippe auf „Mit Dotty teilen“. Wähle Dotty im iPhone-Teilen-Menü, falls angeboten, und sende die Frage dort. NOVA sendet nichts automatisch.</p>
 <label for="gpt-question">Deine Frage</label><textarea id="gpt-question" maxlength="4000" rows="3" placeholder="Was möchtest du klären?"></textarea>
 <label><input id="gpt-genesis" type="checkbox"> Nur die Zahlen der letzten GENESIS-Auswertung hinzufügen</label>
 <div class="gpt-actions"><button type="button" class="primary" id="gpt-prepare">Vorschau erstellen</button></div>
 <label for="gpt-preview">Das kannst du kopieren</label><textarea id="gpt-preview" rows="4" readonly></textarea>
-<div class="gpt-actions"><button type="button" id="gpt-copy">Frage kopieren</button><a class="gpt-link" href="https://chatgpt.com/" rel="noopener noreferrer" target="_blank">ChatGPT öffnen ↗</a></div>
+<div class="gpt-actions"><button type="button" class="primary" id="gpt-share">Mit Dotty teilen</button><button type="button" id="gpt-copy">Frage kopieren</button><a class="gpt-link" href="https://chatgpt.com/" rel="noopener noreferrer" target="_blank">ChatGPT öffnen ↗</a></div>
 <details><summary>Antwort zurück in NOVA speichern</summary><label for="gpt-answer">Antwort einfügen</label>
 <textarea id="gpt-answer" rows="4" maxlength="10000"></textarea><button type="button" id="gpt-save-answer">Als Notiz speichern</button></details>
 <p id="gpt-status" role="status" aria-live="polite"></p></div><div class="section-title">NOVA-Befehle · offline</div><div class="notice">Hier funktionieren feste Befehle auch im Flugmodus. Beispiele: „Aufgabe: Lichtkurve prüfen“, „Notiz: Ideen“ oder „Wie viele Aufgaben habe ich?“</div><div id="chatLog" class="chatlog"><div class="bubble bot">Hallo! Ich bin NOVA in der Prototyp-Version. Ich kann dir helfen, Notizen und Aufgaben zu organisieren. Probiere „Hilfe“, „Aufgabe: Müll rausbringen“ oder „Notiz: Ideen für mein Projekt“.</div></div><form id="chatForm" class="row"><input id="chatInput" class="field grow" placeholder="Schreib NOVA etwas …" maxlength="1000" required><button class="primary" type="submit">Senden</button></form><div class="row"><button id="voiceInput" class="grow">🎙 Spracheingabe</button><button id="speakToggle" class="grow">🔈 Antwort vorlesen: Aus</button></div><p class="muted" id="voiceStatus" style="font-size:12px"></p></section>
@@ -36,7 +36,7 @@
 <button class="primary" id="genesis-demo">Beispieldaten auswerten</button>
 <p><label for="genesis-file">Eigene GENESIS-CSV auswählen</label><br><input type="file" id="genesis-file" accept=".csv,text/csv"></p>
 <pre id="genesis-result" aria-live="polite" style="white-space:pre-wrap;overflow-wrap:anywhere">Noch keine Auswertung.</pre>
-<button id="genesis-export" disabled>Bericht als JSON sichern</button></div></section><div class="footer">NOVA AI Standalone 0.2 · Offline-Befehle und bewusste ChatGPT-Übergabe</div>
+<button id="genesis-export" disabled>Bericht als JSON sichern</button></div></section><div class="footer">NOVA AI Standalone 0.3 · Offline-Befehle und bewusste ChatGPT-Übergabe</div>
 </div><div class="bottom"><div class="bottom-inner"><button onclick="showTab('chat')">✧ NOVA fragen</button><button class="primary" onclick="showTab('tasks')">＋ Aufgabe</button></div></div></main>
 <script>
 (()=>{'use strict';const KEY='nova-ai-standalone-v1-data';let data={notes:[],tasks:[],rules:[{id:'r1',name:'Aufgabe nach dem Speichern prüfen',desc:'Zeigt nach dem Speichern eine Bestätigung.',enabled:true},{id:'r2',name:'Wichtige Aufgaben markieren',desc:'Behält die Priorität, die du beim Erstellen auswählst.',enabled:true},{id:'r3',name:'Vor externen Aktionen nachfragen',desc:'Sicherheitsregel: Externe Aktionen sind in v0.1 deaktiviert.',enabled:true}],chat:[]};let taskFilter='open',speak=false;
@@ -163,6 +163,20 @@ globalThis.NovaGenesis = (() => {
   }
   el('gpt-prepare').onclick=prepare;
   question.oninput=add.onchange=()=>{preview.value='';status.textContent='Vorschau neu erstellen.';};
+  el('gpt-share').onclick=async()=>{
+    if(!preview.value){status.textContent='Erstelle zuerst die Vorschau.';return;}
+    if(typeof navigator.share!=='function'){
+      status.textContent='Teilen ist hier nicht verfügbar. Öffne NOVA in Safari oder nutze „Frage kopieren“.';
+      return;
+    }
+    const payload={text:preview.value};
+    try{
+      await navigator.share(payload);
+      status.textContent='Falls du Dotty gewählt hast, prüfe die Frage im ChatGPT-Fenster und tippe dort auf Senden.';
+    }catch(error){
+      status.textContent=error&&error.name==='AbortError'?'Teilen abgebrochen.':'Teilen konnte nicht geöffnet werden. Öffne NOVA in Safari oder nutze „Frage kopieren“.';
+    }
+  };
   el('gpt-copy').onclick=async()=>{
     if(!preview.value){status.textContent='Erstelle zuerst die Vorschau.';return;}
     try{
