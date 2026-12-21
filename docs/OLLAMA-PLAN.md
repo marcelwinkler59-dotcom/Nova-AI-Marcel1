@@ -127,3 +127,55 @@ Für Deutsch, Zusammenfassungen und Alltagsfragen ist ein aktuelles Qwen-Instruc
 ## Empfehlung
 
 Zuerst Phase 1 mit einem 8B-Modell testen, falls die Hardware es hergibt. Wenn Antwortgeschwindigkeit und Deutsch gut sind, danach Brücke und NOVA-Oberfläche bauen. So wird keine Oberfläche für ein Modell gebaut, das auf dem vorhandenen Computer zu langsam ist.
+
+## Konkrete Hardware von Marcel
+
+- Linux
+- 8 GB RAM
+- Integrierte Grafik mit 485 MB ausgewiesenem Speicher
+
+Die integrierte Grafik ist für das Sprachmodell praktisch nicht entscheidend. Ollama wird das Modell voraussichtlich fast vollständig über CPU und RAM ausführen. Ein 8B-Modell ist auf diesem Computer nicht die richtige erste Wahl.
+
+### Empfohlener Test
+
+1. Zuerst `qwen3:1.7b` testen: kleiner Download, geringer RAM-Verbrauch und die beste Chance auf flüssige Antworten.
+2. Danach optional `qwen3:4b` vergleichen, wenn genügend RAM frei ist und die Antworten des kleineren Modells nicht gut genug sind.
+3. Als Alternative kann `llama3.2:3b` getestet werden.
+
+Für den Anfang:
+
+- Kontextlänge: 4096 Token
+- Nur ein Modell gleichzeitig geladen lassen
+- Nur eine Anfrage gleichzeitig
+- Lange Dokumente und große Notizsammlungen nicht vollständig als Kontext mitschicken
+- Browser und andere speicherhungrige Programme während des Tests schließen
+
+### Testbefehle auf dem Linux-Computer
+
+Ollama installieren:
+
+```bash
+curl -fsSL https://ollama.com/install.sh | sh
+```
+
+Erstes Modell laden und starten:
+
+```bash
+ollama run qwen3:1.7b
+```
+
+Testfrage:
+
+```text
+Antworte auf Deutsch in höchstens fünf Sätzen: Was kannst du für meine persönliche Assistenten-App NOVA tun?
+```
+
+In einem zweiten Terminal Speicher und Ausführung prüfen:
+
+```bash
+ollama ps
+free -h
+lscpu
+```
+
+Erst wenn Geschwindigkeit und Deutsch überzeugen, wird die NOVA-Brücke gebaut. Falls `qwen3:1.7b` zu schwach ist, wird derselbe Test mit `qwen3:4b` wiederholt und die Antwortzeit verglichen.
