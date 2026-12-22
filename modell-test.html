@@ -28,7 +28,7 @@ $("ask").onclick=async()=>{
   $("ask").disabled=true;$("out").textContent="";const t0=performance.now();let n=0;
   try{
     const chunks=await engine.chat.completions.create({messages:[{role:"system",content:"Du bist NOVA, ein freundlicher Assistent. Antworte kurz auf Deutsch. /no_think"},{role:"user",content:$("q").value}],stream:true,max_tokens:200});
-    for await(const c of chunks){const d=c.choices[0]?.delta?.content||"";$("out").textContent+=d;if(d)n++;}
+    let raw="";for await(const c of chunks){const d=c.choices[0]?.delta?.content||"";raw+=d;$("out").textContent=raw.replace(/<think>[\s\S]*?<\/think>/g,"").replace(/<think>[\s\S]*$/,"…").trim();if(d)n++;}
     const s=((performance.now()-t0)/1000).toFixed(1);
     $("status").textContent=`Fertig in ${s} s (${n} Stücke).`;
   }catch(e){$("status").textContent="❌ Fehler: "+e.message;}
