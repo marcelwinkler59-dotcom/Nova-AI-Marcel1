@@ -1,0 +1,37 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOVA Modell-Test</title>
+<style>body{font-family:-apple-system,sans-serif;background:#0b1020;color:#eef;margin:0;padding:20px}h1{font-size:22px}select,button,textarea{width:100%;font-size:16px;padding:12px;border-radius:10px;margin:8px 0;box-sizing:border-box}button{background:#4f7cff;color:#fff;border:0}#status{white-space:pre-wrap;background:#151b33;padding:12px;border-radius:10px;min-height:60px}#out{white-space:pre-wrap;background:#101830;padding:12px;border-radius:10px;min-height:80px}</style></head>
+<body><h1>✨ NOVA Modell-Test</h1>
+<p>Das Modell läuft direkt auf deinem iPhone. Erster Download kann dauern – am besten im WLAN.</p>
+<select id="model">
+<option value="Qwen3-0.6B-q4f16_1-MLC">Qwen3 0.6B – klein &amp; schnell</option>
+<option value="Llama-3.2-1B-Instruct-q4f16_1-MLC">Llama 3.2 1B – ausgewogen</option>
+<option value="Qwen3-1.7B-q4f16_1-MLC">Qwen3 1.7B – schlauer, schwerer</option>
+</select>
+<button id="load">Modell laden</button>
+<div id="status">Bereit.</div>
+<textarea id="q" rows="3">Warum ist der Himmel blau? Antworte kurz auf Deutsch.</textarea>
+<button id="ask" disabled>Fragen</button>
+<div id="out"></div>
+<script type="module">
+import * as webllm from "https://esm.run/@mlc-ai/web-llm";
+const $=id=>document.getElementById(id); let engine=null;
+if(!navigator.gpu){$("status").textContent="⚠️ WebGPU fehlt in diesem Browser. Bitte in Safari öffnen und iOS aktualisieren.";}
+$("load").onclick=async()=>{
+  try{$("load").disabled=true;
+    engine=await webllm.CreateMLCEngine($("model").value,{initProgressCallback:r=>{$("status").textContent=r.text;}});
+    $("status").textContent="✅ Modell geladen. Du kannst fragen.";$("ask").disabled=false;
+  }catch(e){$("status").textContent="❌ Fehler: "+e.message;$("load").disabled=false;}
+};
+$("ask").onclick=async()=>{
+  $("ask").disabled=true;$("out").textContent="";const t0=performance.now();let n=0;
+  try{
+    const chunks=await engine.chat.completions.create({messages:[{role:"system",content:"Du bist NOVA, ein freundlicher Assistent. Antworte kurz auf Deutsch. /no_think"},{role:"user",content:$("q").value}],stream:true,max_tokens:200});
+    for await(const c of chunks){const d=c.choices[0]?.delta?.content||"";$("out").textContent+=d;if(d)n++;}
+    const s=((performance.now()-t0)/1000).toFixed(1);
+    $("status").textContent=`Fertig in ${s} s (${n} Stücke).`;
+  }catch(e){$("status").textContent="❌ Fehler: "+e.message;}
+  $("ask").disabled=false;
+};
+</script></body></html>
