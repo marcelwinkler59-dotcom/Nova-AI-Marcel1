@@ -1,0 +1,1529 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#04060f" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Plejadenlicht" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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" />
+    <link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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" />
+    <title>Plejadenlicht – Flottenkommando</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+    <style>
+      * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        font-family: "Nunito", system-ui, -apple-system, sans-serif;
+        color: #eaf4ff;
+        background:
+          radial-gradient(1px 1px at 12% 22%, rgba(255,255,255,.8) 50%, transparent 51%),
+          radial-gradient(1.5px 1.5px at 78% 12%, rgba(255,255,255,.7) 50%, transparent 51%),
+          radial-gradient(1px 1px at 42% 68%, rgba(255,255,255,.6) 50%, transparent 51%),
+          radial-gradient(900px 500px at 85% -10%, rgba(88,60,180,.35), transparent 60%),
+          radial-gradient(800px 500px at -10% 110%, rgba(0,120,160,.28), transparent 60%),
+          #04060f;
+        min-height: 100dvh;
+        padding: 10px 10px max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px), 16px);
+      }
+      .wrap { max-width: 1080px; margin: 0 auto; }
+      header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin: 2px 2px 8px; }
+      h1 {
+        font-family: "Orbitron", sans-serif; font-size: clamp(18px, 4.6vw, 29px);
+        margin: 0; letter-spacing: .04em; font-weight: 800;
+        background: linear-gradient(90deg, #9be9ff, #c9b8ff 55%, #ffd9a0);
+        -webkit-background-clip: text; background-clip: text; color: transparent;
+      }
+      .cmd { font-size: 14px; color: #b9d2f2; font-weight: 800; }
+      .cmd b { color: #ffd9a0; }
+      .xpbar { height: 7px; border-radius: 99px; background: rgba(255,255,255,.12); overflow: hidden; margin: 2px 2px 9px; }
+      .xpbar > div { height: 100%; background: linear-gradient(90deg, #c9a8ff, #8df0ff); transition: width .4s ease; }
+      .hud { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin-bottom: 8px; }
+      .stat {
+        background: rgba(16,26,52,.82); border: 1px solid rgba(120,180,255,.22);
+        border-radius: 13px; padding: 7px 10px; display: flex; align-items: center; gap: 8px; min-height: 48px;
+      }
+      .stat .dot { flex: none; width: 13px; height: 13px; border-radius: 4px; transform: rotate(45deg); }
+      .stat .lab { font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: #8fb2dd; font-weight: 900; line-height: 1.15; }
+      .stat .val { font-family: "Orbitron", sans-serif; font-size: 15px; font-weight: 700; line-height: 1.2; }
+      .stat .val small { color: #8fb2dd; font-size: 11px; font-family: "Nunito", sans-serif; font-weight: 800; }
+      .hint {
+        display: flex; align-items: center; gap: 10px;
+        background: rgba(20,44,80,.65); border: 1px solid rgba(110,200,255,.25);
+        border-radius: 14px; padding: 9px 14px; font-size: 15px; font-weight: 800; margin-bottom: 8px; line-height: 1.35;
+      }
+      .hint .pulse { flex: none; width: 10px; height: 10px; border-radius: 50%; background: #6ee7ff; box-shadow: 0 0 10px #6ee7ff; }
+      .stage {
+        position: relative; border-radius: 20px; overflow: hidden;
+        border: 1px solid rgba(120,180,255,.35);
+        box-shadow: 0 18px 50px rgba(0,0,0,.55), 0 0 0 4px rgba(40,80,160,.12);
+        height: clamp(330px, 47dvh, 520px); background: #050914;
+      }
+      canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+      .toast {
+        position: absolute; left: 50%; top: 14px; transform: translate(-50%, -8px);
+        background: rgba(8,18,40,.94); border: 1px solid rgba(140,220,255,.5);
+        color: #eaf7ff; font-weight: 900; font-size: 15px; text-align: center;
+        padding: 10px 18px; border-radius: 16px; opacity: 0; pointer-events: none;
+        transition: opacity .25s ease, transform .25s ease; max-width: 94%; z-index: 5; line-height: 1.35;
+      }
+      .toast.show { opacity: 1; transform: translate(-50%, 0); }
+      .overlay {
+        position: absolute; inset: 0; z-index: 6; display: none;
+        background: rgba(4,8,20,.9); backdrop-filter: blur(3px);
+        padding: 18px 14px; overflow-y: auto;
+      }
+      .overlay.on { display: block; }
+      .overlay .card { max-width: 580px; margin: 0 auto; background: rgba(16,28,58,.97); border: 1px solid rgba(130,200,255,.35); border-radius: 18px; padding: 20px 22px; }
+      .overlay h2 { font-family: "Orbitron", sans-serif; margin: 0 0 12px; font-size: 20px; }
+      .overlay ol { margin: 0 0 14px; padding-left: 22px; line-height: 1.55; font-size: 16px; }
+      .overlay li { margin-bottom: 9px; }
+      .overlay p { color: #b9d2f2; line-height: 1.5; }
+      .tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin-top: 9px; }
+      .tabs button {
+        min-height: 54px; border-radius: 14px; cursor: pointer; font-family: inherit;
+        font-size: 15px; font-weight: 900; color: #cfe7ff; padding: 6px 2px;
+        background: rgba(30,52,100,.55); border: 1px solid rgba(120,180,255,.3); position: relative;
+      }
+      .tabs button.on { background: linear-gradient(180deg, rgba(80,170,240,.75), rgba(40,110,200,.75)); border-color: #6ee7ff; color: #fff; }
+      .tabs .badge {
+        position: absolute; top: 5px; right: 7px; min-width: 20px; height: 20px; padding: 0 5px;
+        border-radius: 99px; background: #ffb347; color: #4a2a00; font-size: 12px; font-weight: 900;
+        display: flex; align-items: center; justify-content: center;
+      }
+      .panel { margin-top: 9px; }
+      .panel > h2 { margin: 6px 2px 2px; font-size: 21px; font-family: "Orbitron", sans-serif; letter-spacing: .02em; }
+      .panel .sub { color: #a9c4e8; font-weight: 800; margin: 0 2px 10px; font-size: 15px; line-height: 1.4; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+      .card {
+        background: rgba(14,24,50,.86); border: 1px solid rgba(120,180,255,.24);
+        border-radius: 17px; padding: 14px 15px;
+      }
+      .card.sel { border-color: #6ee7ff; box-shadow: 0 0 0 2px rgba(110,231,255,.25); }
+      .card h3 { margin: 0 0 2px; font-size: 18px; display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+      .card .kind { color: #9db8d8; font-weight: 800; font-size: 14px; margin-bottom: 8px; line-height: 1.4; }
+      .lvl { font-family: "Orbitron", sans-serif; font-size: 12px; background: rgba(255,179,71,.18); border: 1px solid rgba(255,179,71,.55); color: #ffd9a0; border-radius: 99px; padding: 2px 10px; }
+      .tag { font-size: 12px; font-weight: 900; border-radius: 99px; padding: 2px 10px; border: 1px solid; }
+      .tag.kampf { color: #ffb0a0; border-color: rgba(255,140,110,.6); background: rgba(200,70,40,.18); }
+      .tag.bergbau { color: #ffe08a; border-color: rgba(255,200,90,.6); background: rgba(200,150,30,.16); }
+      .tag.forschung { color: #a8f0ff; border-color: rgba(110,220,255,.6); background: rgba(40,140,200,.18); }
+      .tag.bereit { color: #a8ffc8; border-color: rgba(110,255,170,.55); background: rgba(40,180,100,.16); }
+      .tag.unterwegs { color: #c9b8ff; border-color: rgba(180,150,255,.6); background: rgba(110,70,220,.18); }
+      .facts { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+      .fact { background: rgba(90,150,255,.13); border: 1px solid rgba(120,180,255,.22); border-radius: 99px; padding: 4px 11px; font-size: 13.5px; font-weight: 800; }
+      .fact b { color: #9be9ff; }
+      .fact.warn b { color: #ffb0a0; }
+      .fact.good b { color: #a8ffc8; }
+      .bar { height: 10px; border-radius: 99px; background: rgba(255,255,255,.12); overflow: hidden; margin: 4px 0 10px; }
+      .bar > div { height: 100%; border-radius: 99px; transition: width .4s ease; }
+      .bar.hp > div { background: linear-gradient(90deg, #3fd97a, #a8ffc8); }
+      .bar.hp.low > div { background: linear-gradient(90deg, #ff5d5d, #ffb347); }
+      .bar.prog > div { background: linear-gradient(90deg, #ffb347, #ffe08a); }
+      .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+      button.act {
+        min-height: 52px; padding: 10px 18px; border-radius: 14px; border: 0; cursor: pointer;
+        font-family: inherit; font-size: 16px; font-weight: 900; color: #06223a; flex: 1 1 auto;
+        background: linear-gradient(180deg, #8df0ff, #3fc6f2);
+        box-shadow: 0 6px 18px rgba(63,198,242,.3);
+      }
+      button.act.danger { background: linear-gradient(180deg, #ffb09a, #ff7a5c); color: #4a1400; box-shadow: 0 6px 18px rgba(255,122,92,.3); }
+      button.act.gold { background: linear-gradient(180deg, #ffe08a, #ffb347); color: #4a2a00; box-shadow: 0 6px 18px rgba(255,179,71,.3); }
+      button.act:active { transform: translateY(1px); }
+      button.act:disabled { background: rgba(120,140,175,.35); color: #c3d2ea; box-shadow: none; cursor: not-allowed; }
+      button.ghost {
+        min-height: 52px; padding: 10px 16px; border-radius: 14px; cursor: pointer; flex: 1 1 auto;
+        font-family: inherit; font-size: 15px; font-weight: 900; color: #cfe7ff;
+        background: rgba(60,100,180,.22); border: 1px solid rgba(130,200,255,.4);
+      }
+      button.ghost:disabled { opacity: .45; cursor: not-allowed; }
+      .cost { font-size: 13.5px; color: #b9d2f2; font-weight: 800; margin: 0 0 9px; line-height: 1.45; }
+      .cost .no { color: #ff9a8a; }
+      .section-title { font-family: "Orbitron", sans-serif; font-size: 16px; margin: 18px 2px 9px; letter-spacing: .03em; }
+      select.officer {
+        width: 100%; min-height: 50px; border-radius: 13px; margin-bottom: 10px;
+        background: rgba(30,52,100,.8); color: #eaf4ff; border: 1px solid rgba(130,200,255,.45);
+        font-family: inherit; font-size: 15px; font-weight: 800; padding: 8px 12px;
+      }
+      .officer-card { text-align: left; }
+      .avatar {
+        width: 52px; height: 52px; border-radius: 15px; flex: none;
+        display: flex; align-items: center; justify-content: center;
+        font-family: "Orbitron", sans-serif; font-weight: 800; font-size: 19px; color: #081426;
+      }
+      .row { display: flex; gap: 12px; align-items: flex-start; }
+      .row .grow { flex: 1; min-width: 0; }
+      .rarity { font-size: 12px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; }
+      .toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+      .toolbar button {
+        min-height: 48px; padding: 8px 16px; border-radius: 12px; cursor: pointer;
+        font-family: inherit; font-size: 15px; font-weight: 900; color: #cfe7ff;
+        background: rgba(30,52,100,.55); border: 1px solid rgba(120,180,255,.3);
+      }
+      .toolbar button.reset { color: #ffb0a0; border-color: rgba(255,140,110,.45); }
+      .log { margin-top: 10px; color: #8fb2dd; font-size: 14px; font-weight: 800; line-height: 1.5; min-height: 20px; }
+      .empty { color: #a9c4e8; font-weight: 800; padding: 6px 2px; line-height: 1.5; }
+      @media (max-width: 640px) {
+        .hud { grid-template-columns: repeat(2, 1fr); }
+        .stage { height: clamp(320px, 44dvh, 460px); }
+        .tabs button { font-size: 13.5px; }
+        .grid { grid-template-columns: 1fr; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .toast, .bar > div, .xpbar > div { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>Plejadenlicht – Flottenkommando</h1>
+        <span class="cmd" id="cmdLine">Kommandant Stufe <b>1</b></span>
+      </header>
+      <div class="xpbar"><div id="xpFill" style="width:0%"></div></div>
+
+      <div class="hud" id="hud"></div>
+      <div class="hint"><span class="pulse"></span><span id="hintText">Willkommen an deiner Station, Kommandant.</span></div>
+
+      <div class="stage" id="stage">
+        <canvas id="game" aria-label="Spielfläche"></canvas>
+        <div class="toast" id="toast" role="status"></div>
+        <div class="overlay" id="help">
+          <div class="card">
+            <h2>So spielst du</h2>
+            <ol>
+              <li><b>Deine Station</b> ist deine Basis. Baue Gebäude aus: Kommandozentrale, Schiffswerft, Forschung, Lager und Reparaturdock. Das kostet Rohstoffe und ein bisschen Zeit.</li>
+              <li><b>Galaxie:</b> Tippe auf der Karte ein Sternensystem an. Dort findest du <b>Feindschiffe</b> (rot), <b>Minenfelder</b> (gold) und <b>Planeten</b> zum Erforschen (blau).</li>
+              <li><b>Schiff senden:</b> Wähle bei einem Ziel ein freies Schiff und tippe auf „Senden“. Es fliegt hin, kämpft, baut ab oder forscht – und kommt danach von allein zur Station zurück.</li>
+              <li><b>Kampfschiffe</b> sind stark gegen Feinde, <b>Bergbauschiffe</b> laden viel Rohstoff, <b>Forschungsschiffe</b> finden auf Planeten die besten Schätze. Achte auf die Stärke: Ist der Feind viel stärker, wird es gefährlich.</li>
+              <li><b>Reparieren:</b> Beschädigte Schiffe reparierst du im Reiter „Flotte“ an der Station.</li>
+              <li><b>Offiziere</b> geben Boni. Weise sie in der Flotte einem Schiff zu und wirb neue an.</li>
+              <li><b>Missionen</b> geben Belohnungen – und jeden Tag wartet eine <b>Tagesbelohnung</b> auf dich.</li>
+            </ol>
+            <p>Dein Spielstand wird automatisch in diesem Browser gespeichert. Schiffe fliegen auch weiter, wenn du die Seite kurz verlässt.</p>
+            <button class="act" id="helpClose" style="width:100%">Verstanden, los geht’s</button>
+          </div>
+        </div>
+      </div>
+
+      <nav class="tabs" id="tabs">
+        <button data-tab="station">Station</button>
+        <button data-tab="galaxie">Galaxie</button>
+        <button data-tab="flotte">Flotte</button>
+        <button data-tab="missionen">Missionen</button>
+      </nav>
+
+      <section class="panel" id="panel" aria-live="polite"></section>
+
+      <div class="toolbar">
+        <button id="btnHelp">Anleitung</button>
+        <button id="btnSound">Ton: an</button>
+        <button id="btnReset" class="reset">Spielstand zurücksetzen</button>
+      </div>
+      <div class="log" id="log"></div>
+    </div>
+
+<script>
+(function () {
+"use strict";
+
+/* ================= Grundlagen ================= */
+function mulberry32(a){return function(){a|=0;a=(a+0x6D2B79F5)|0;var t=Math.imul(a^(a>>>15),1|a);t=(t+Math.imul(t^(t>>>7),61|t))^t;return((t^(t>>>14))>>>0)/4294967296;};}
+function pick(rng,arr){return arr[Math.floor(rng()*arr.length)];}
+function clamp(v,lo,hi){return Math.max(lo,Math.min(hi,v));}
+function fmt(n){return Math.floor(n).toLocaleString("de-DE");}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function now(){return Date.now();}
+function fmtTime(ms){
+  var s=Math.max(0,Math.ceil(ms/1000));
+  if(s<60)return s+" Sek.";
+  var m=Math.floor(s/60);s=s%60;
+  if(m<60)return m+" Min. "+(s?s+" Sek.":"");
+  return Math.floor(m/60)+" Std. "+(m%60)+" Min.";
+}
+
+var RES={
+  stahl:{name:"Stahl",color:"#b8c8dd"},
+  kristall:{name:"Kristall",color:"#c9a8ff"},
+  gas:{name:"Gas",color:"#7dffcb"},
+  energie:{name:"Energie",color:"#ffd76a"}
+};
+var RES_KEYS=["stahl","kristall","gas","energie"];
+
+/* ================= Stammdaten ================= */
+var BUILDINGS=[
+  {id:"kommando",name:"Kommandozentrale",desc:"Das Herz deiner Station. Ihre Stufe begrenzt alle anderen Gebäude und stärkt deine Flotte.",effect:function(l){return "+"+(l*4)+" % Schiffsstärke";}},
+  {id:"werft",name:"Schiffswerft",desc:"Erlaubt höhere Schiffs-Level. Ab Stufe 2 kannst du ein viertes Schiff bauen.",effect:function(l){return "Schiffe bis Level "+(3+l*2);}},
+  {id:"forschung",name:"Forschungslabor",desc:"Bessere Waffen, Bohrer und Scanner für alle Schiffe.",effect:function(l){return "+"+((l-1)*8)+" % Kampf, Abbau & Forschung";}},
+  {id:"lager",name:"Lager",desc:"Mehr Platz für Stahl, Kristall, Gas und Energie.",effect:function(l){return "Kapazität "+fmt(capFor(l))+" je Rohstoff";}},
+  {id:"reparatur",name:"Reparaturdock",desc:"Beschädigte Schiffe werden schneller und günstiger repariert.",effect:function(l){return "Reparatur "+(100-(l-1)*15)+" % Zeit & Kosten";}}
+];
+function capFor(lagerLevel){return 900+lagerLevel*700;}
+function buildingCost(id,level){ /* level = Zielstufe */
+  var base={kommando:{stahl:220,kristall:30,gas:60},werft:{stahl:180,gas:40},forschung:{stahl:120,kristall:45,gas:50},lager:{stahl:140,gas:30},reparatur:{stahl:160,kristall:20}}[id];
+  var f=Math.pow(1.75,level-2);var out={};
+  for(var k in base)out[k]=Math.round(base[k]*f/5)*5;
+  return out;
+}
+function buildingTime(level){return (12+level*10)*1000;}
+
+var SHIP_DEFS=[
+  {id:"plejadenlicht",name:"Plejadenlicht",spec:"kampf",specName:"Kampfschiff",power:150,hull:320,cargo:140,speed:1.0,mineRate:1.6,color:"#4a90e0",desc:"Dein breites blaues Flaggschiff – stark im Kampf."},
+  {id:"felsbrecher",name:"Felsbrecher",spec:"bergbau",specName:"Bergbauschiff",power:75,hull:280,cargo:340,speed:0.85,mineRate:7,color:"#e0a04a",desc:"Lädt riesige Mengen Rohstoff in Minenfeldern."},
+  {id:"sternsucher",name:"Sternsucher",spec:"forschung",specName:"Forschungsschiff",power:90,hull:230,cargo:170,speed:1.2,mineRate:1.6,color:"#4ad0c0",desc:"Schnell und findet auf Planeten die besten Funde."},
+  {id:"kometenreiter",name:"Kometenreiter",spec:"kampf",specName:"Kampfschiff",power:240,hull:430,cargo:180,speed:1.1,mineRate:1.6,color:"#b06ee0",desc:"Ein schweres Kampfschiff für gefährliche Systeme.",buildCost:{stahl:650,kristall:90,gas:160},needsWerft:2}
+];
+var OFFICER_DEFS=[
+  {id:"mara",name:"Mara Voss",role:"Waffenoffizierin",bonus:"kampf",per:12,rarity:"Selten",color:"#ffb09a"},
+  {id:"jorin",name:"Jorin Tal",role:"Bergbau-Ingenieur",bonus:"bergbau",per:20,rarity:"Selten",color:"#ffe08a"},
+  {id:"selin",name:"Selin Arda",role:"Chefforscherin",bonus:"forschung",per:25,rarity:"Selten",color:"#a8f0ff"},
+  {id:"kato",name:"Kato Ren",role:"Steuermann",bonus:"tempo",per:15,rarity:"Gewöhnlich",color:"#a8ffc8"},
+  {id:"ira",name:"Ira Solen",role:"Schildtechnikerin",bonus:"kampf",per:8,rarity:"Gewöhnlich",color:"#ffc8dd"},
+  {id:"dario",name:"Dario Venn",role:"Fördermeister",bonus:"bergbau",per:12,rarity:"Gewöhnlich",color:"#ffd9a0"},
+  {id:"noa",name:"Noa Lind",role:"Astrophysikerin",bonus:"forschung",per:15,rarity:"Gewöhnlich",color:"#c9b8ff"},
+  {id:"vex",name:"Vex Arin",role:"Flottenlegende",bonus:"kampf",per:20,rarity:"Legendär",color:"#ffd76a"}
+];
+var BONUS_NAME={kampf:"Kampfstärke",bergbau:"Abbaugeschwindigkeit",forschung:"Forschungsbeute",tempo:"Fluggeschwindigkeit"};
+
+var SYSTEM_DEFS=[
+  {name:"Plejaden",x:300,y:520,home:true},
+  {name:"Velora",x:170,y:330},{name:"Karanis",x:440,y:380},{name:"Toruna",x:250,y:720},
+  {name:"Miralis",x:560,y:560},{name:"Xebek",x:120,y:120},{name:"Araluna",x:605,y:345},
+  {name:"Belor",x:480,y:790},{name:"Coranis",x:800,y:470},{name:"Draketh",x:760,y:150},
+  {name:"Elyora",x:880,y:720},{name:"Fenaris",x:920,y:300}
+];
+var ENEMY_NAMES=["Plünderer","Korsar","Wächterdrohne","Schwarmjäger","Raumwache","Freibeuter"];
+var PLANET_NAMES=["Auralis","Brinova","Caldera","Dunaris","Esmerin","Falkora","Glimmera","Havona","Iridis","Joruna","Kelvara","Luminis","Morvain","Nerida","Ostara","Pelagia","Quorina","Ravessa","Solmira","Tavira","Umbara","Vireo","Wynara","Ysolde"];
+var PLANET_KINDS=["Üppiger Dschungel","Wüstenplanet","Eiswelt","Vulkanwelt","Ozeanwelt","Kristallwelt","Grüne Graswelt","Mondlandschaft","Rosa Blütenwelt","Giftiger Sumpf"];
+var PLANET_COLS=[["#7fd8c9","#2e7d46"],["#f2b879","#d99a55"],["#bfe6ff","#9fc4e8"],["#ff9a5c","#6e2430"],["#8fd8ff","#2e8fae"],["#c9a8ff","#4a3578"],["#b8ecff","#63b85c"],["#d8e2f2","#7d8699"],["#ffb8dd","#b85c94"],["#a8c86b","#55663a"]];
+
+var MISSIONS=[
+  {id:"m1",name:"Erster Sieg",desc:"Besiege 1 Feindschiff",stat:"battlesWon",target:1,reward:{stahl:150,energie:40},xp:30},
+  {id:"m2",name:"Rohstoffe sichern",desc:"Baue insgesamt 200 Rohstoffe ab",stat:"mined",target:200,reward:{gas:120,stahl:100},xp:30},
+  {id:"m3",name:"Station ausbauen",desc:"Verbessere 1 Gebäude",stat:"upgrades",target:1,reward:{stahl:200,kristall:25},xp:40},
+  {id:"m4",name:"Neue Welten",desc:"Erforsche 2 Planeten",stat:"explores",target:2,reward:{kristall:60,energie:50},xp:50},
+  {id:"m5",name:"Flotte stärken",desc:"Verbessere ein Schiff um 2 Level",stat:"shipLevels",target:2,reward:{stahl:250,gas:80},xp:60},
+  {id:"m6",name:"Kampfverband",desc:"Besiege insgesamt 5 Feindschiffe",stat:"battlesWon",target:5,reward:{stahl:350,kristall:50},xp:80},
+  {id:"m7",name:"Bergbau-Meister",desc:"Baue insgesamt 1.500 Rohstoffe ab",stat:"mined",target:1500,reward:{stahl:400,gas:250},xp:90},
+  {id:"m8",name:"Offizierskorps",desc:"Wirb 2 neue Offiziere an",stat:"recruited",target:2,reward:{kristall:90},xp:70},
+  {id:"m9",name:"Großausbau",desc:"Verbessere insgesamt 5 Gebäude",stat:"upgrades",target:5,reward:{stahl:600,kristall:80,gas:200},xp:120},
+  {id:"m10",name:"Sternenkartograf",desc:"Erforsche insgesamt 8 Planeten",stat:"explores",target:8,reward:{kristall:160,energie:120},xp:140},
+  {id:"m11",name:"Schrecken der Piraten",desc:"Besiege insgesamt 15 Feindschiffe",stat:"battlesWon",target:15,reward:{stahl:900,kristall:150,gas:300},xp:200},
+  {id:"m12",name:"Imperium der Plejaden",desc:"Erreiche Kommandanten-Stufe 6",stat:"cmdLevel",target:6,reward:{stahl:1200,kristall:250,gas:500,energie:300},xp:0}
+];
+
+/* ================= Spielstand ================= */
+var SAVE_KEY="plejadenlicht-flottenkommando-v1";
+var state=null;
+var ui={tab:"station",view:"station",systemId:0,nodeId:null,shipId:null,sound:true};
+
+function genSystems(){
+  return SYSTEM_DEFS.map(function(def,si){
+    var rng=mulberry32(1000+si*777);
+    var home=SYSTEM_DEFS[0];
+    var distHome=Math.hypot(def.x-home.x,def.y-home.y);
+    var tier=def.home?1:1+Math.floor(distHome/190);
+    var nodes=[];
+    var mineRes=["stahl","gas","kristall"];
+    for(var i=0;i<2;i++){
+      var lvl=Math.max(1,tier+(rng()<0.4?1:0)- (def.home&&i===0?0:0));
+      nodes.push({id:"e"+i,kind:"enemy",name:pick(rng,ENEMY_NAMES),level:lvl,
+        power:Math.round((70+lvl*55)*(0.9+rng()*0.25)),
+        angle:rng()*Math.PI*2,radius:0.55+rng()*0.35,respawnAt:0,seed:Math.floor(rng()*1e9)});
+    }
+    for(var j=0;j<2;j++){
+      var res=mineRes[(si+j)%3];
+      nodes.push({id:"m"+j,kind:"mine",name:RES[res].name+"-Minenfeld",res:res,level:tier,
+        amount:600+tier*250,maxAmount:600+tier*250,
+        angle:rng()*Math.PI*2,radius:0.5+rng()*0.42,seed:Math.floor(rng()*1e9)});
+    }
+    var pCount=def.home?1:2;
+    for(var k=0;k<pCount;k++){
+      var kindIdx=Math.floor(rng()*PLANET_KINDS.length);
+      nodes.push({id:"p"+k,kind:"planet",name:PLANET_NAMES[(si*2+k)%PLANET_NAMES.length],
+        planetKind:PLANET_KINDS[kindIdx],cols:PLANET_COLS[kindIdx],level:tier,
+        angle:rng()*Math.PI*2,radius:0.62+rng()*0.3,cooldownAt:0,seed:Math.floor(rng()*1e9)});
+    }
+    return {id:si,name:def.name,x:def.x,y:def.y,home:!!def.home,tier:tier,nodes:nodes};
+  });
+}
+function newState(){
+  var ships={};
+  SHIP_DEFS.forEach(function(d,i){
+    ships[d.id]={id:d.id,owned:i<3,level:1,hull:d.hull,status:"docked",officer:null,mission:null,repairEndAt:0};
+  });
+  ships.plejadenlicht.officer="mara";
+  ships.felsbrecher.officer="jorin";
+  ships.sternsucher.officer="selin";
+  return {
+    v:1,
+    res:{stahl:700,kristall:160,gas:320,energie:220},
+    cmdLevel:1,cmdXp:0,
+    buildings:{kommando:1,werft:1,forschung:1,lager:1,reparatur:1},
+    buildJobs:{}, /* id -> {endAt,target} */
+    ships:ships,
+    officers:{mara:1,jorin:1,selin:1},
+    systems:genSystems(),
+    stats:{battlesWon:0,mined:0,upgrades:0,explores:0,shipLevels:0,recruited:0},
+    missionsClaimed:{},
+    daily:{last:"",streak:0},
+    lastTick:now(),
+    log:"Willkommen an deiner Station im Plejaden-System, Kommandant."
+  };
+}
+function save(){
+  try{localStorage.setItem(SAVE_KEY,JSON.stringify(state));}catch(e){}
+}
+function load(){
+  try{
+    var raw=localStorage.getItem(SAVE_KEY);
+    if(raw){var s=JSON.parse(raw);if(s&&s.v===1&&s.ships&&s.systems)return s;}
+  }catch(e){}
+  return null;
+}
+
+/* ================= Abgeleitete Werte ================= */
+function cap(){return capFor(state.buildings.lager);}
+function shipDef(id){for(var i=0;i<SHIP_DEFS.length;i++)if(SHIP_DEFS[i].id===id)return SHIP_DEFS[i];return null;}
+function officerDef(id){for(var i=0;i<OFFICER_DEFS.length;i++)if(OFFICER_DEFS[i].id===id)return OFFICER_DEFS[i];return null;}
+function buildingDef(id){for(var i=0;i<BUILDINGS.length;i++)if(BUILDINGS[i].id===id)return BUILDINGS[i];return null;}
+function researchBonus(){return 1+(state.buildings.forschung-1)*0.08;}
+function officerBonus(ship,type){
+  if(!ship.officer)return 0;
+  var def=officerDef(ship.officer),lvl=state.officers[ship.officer]||0;
+  if(!def||!lvl||def.bonus!==type)return 0;
+  return def.per*(1+(lvl-1)*0.5)/100;
+}
+function shipMaxHull(ship){return Math.round(shipDef(ship.id).hull*(1+(ship.level-1)*0.22));}
+function shipPower(ship){
+  var d=shipDef(ship.id);
+  var p=d.power*(1+(ship.level-1)*0.24);
+  if(d.spec==="kampf")p*=1.3;
+  p*=1+state.buildings.kommando*0.04;
+  p*=researchBonus();
+  p*=1+officerBonus(ship,"kampf");
+  var hullFrac=clamp(ship.hull/shipMaxHull(ship),0,1);
+  p*=0.55+0.45*hullFrac;
+  return Math.round(p);
+}
+function shipCargo(ship){return Math.round(shipDef(ship.id).cargo*(1+(ship.level-1)*0.15));}
+function mineRate(ship){
+  var d=shipDef(ship.id);
+  return d.mineRate*(1+(ship.level-1)*0.12)*researchBonus()*(1+officerBonus(ship,"bergbau"));
+}
+function maxShipLevel(){return 3+state.buildings.werft*2;}
+function systemById(id){return state.systems[id];}
+function nodeById(sys,nodeId){for(var i=0;i<sys.nodes.length;i++)if(sys.nodes[i].id===nodeId)return sys.nodes[i];return null;}
+function travelSeconds(ship,sys){
+  var home=state.systems[0];
+  var d=Math.hypot(sys.x-home.x,sys.y-home.y);
+  var base=sys.home?7:12+d/16;
+  var speed=shipDef(ship.id).speed*(1+officerBonus(ship,"tempo"));
+  return Math.max(5,Math.round(base/speed));
+}
+function energyCost(sys){
+  var home=state.systems[0];
+  return Math.max(4,Math.round(Math.hypot(sys.x-home.x,sys.y-home.y)/28)+4);
+}
+function canAfford(cost){
+  for(var k in cost)if(state.res[k]<cost[k])return false;
+  return true;
+}
+function pay(cost){for(var k in cost)state.res[k]-=cost[k];}
+function gain(loot){
+  var got={};
+  for(var k in loot){
+    var add=Math.min(loot[k],Math.max(0,cap()-state.res[k]));
+    state.res[k]+=add;got[k]=add;
+  }
+  return got;
+}
+function lootText(loot){
+  var parts=[];
+  for(var k in loot)if(loot[k]>0)parts.push("+"+fmt(loot[k])+" "+RES[k].name);
+  return parts.length?parts.join(", "):"nichts (Lager voll)";
+}
+function costText(cost){
+  var parts=[];
+  for(var k in cost){
+    var ok=state.res[k]>=cost[k];
+    parts.push((ok?"":'<span class="no">')+fmt(cost[k])+" "+RES[k].name+(ok?"":"</span>"));
+  }
+  return parts.join(" · ");
+}
+function gainXp(amount){
+  if(amount<=0)return;
+  state.cmdXp+=amount;
+  var need=state.cmdLevel*120;
+  while(state.cmdXp>=need){
+    state.cmdXp-=need;state.cmdLevel++;
+    var reward={stahl:150*state.cmdLevel,kristall:30*state.cmdLevel,gas:80*state.cmdLevel,energie:60*state.cmdLevel};
+    gain(reward);
+    toast("Kommandanten-Stufe "+state.cmdLevel+" erreicht! Belohnung: "+lootText(reward));
+    beep(880,0.25);setTimeout(function(){beep(1174,0.3);},180);
+    need=state.cmdLevel*120;
+  }
+}
+function statValue(stat){return stat==="cmdLevel"?state.cmdLevel:(state.stats[stat]||0);}
+function claimableMissions(){
+  return MISSIONS.filter(function(m){return !state.missionsClaimed[m.id]&&statValue(m.stat)>=m.target;}).length;
+}
+function todayStr(){var d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();}
+function dailyAvailable(){return state.daily.last!==todayStr();}
+
+/* ================= Aktionen ================= */
+function setLog(msg){state.log=msg;var el=document.getElementById("log");if(el)el.textContent=msg;}
+
+function dispatch(shipId,systemId,nodeId){
+  var ship=state.ships[shipId],sys=systemById(systemId),node=nodeById(sys,nodeId);
+  if(!ship||!ship.owned||ship.status!=="docked"||!node)return;
+  if(ship.hull<shipMaxHull(ship)*0.2){toast(shipDef(shipId).name+" ist zu stark beschädigt – erst reparieren!");return;}
+  var cost=energyCost(sys);
+  if(state.res.energie<cost){toast("Nicht genug Energie für den Flug ("+cost+" nötig). Energie lädt sich an der Station wieder auf.");return;}
+  if(node.kind==="enemy"&&node.respawnAt>now()){toast("Dieser Feind ist schon besiegt.");return;}
+  if(node.kind==="mine"&&node.amount<10){toast("Dieses Minenfeld ist leer und füllt sich langsam wieder.");return;}
+  if(node.kind==="planet"&&node.cooldownAt>now()){toast("Dieser Planet wurde gerade erforscht.");return;}
+  state.res.energie-=cost;
+  var secs=travelSeconds(ship,sys);
+  ship.status="outbound";
+  ship.mission={systemId:systemId,nodeId:nodeId,kind:node.kind,departAt:now(),arriveAt:now()+secs*1000,travelSecs:secs,phaseEndAt:0,returnEndAt:0,loot:{},xp:0,note:""};
+  var what=node.kind==="enemy"?"zum Kampf gegen "+node.name+" (Stufe "+node.level+")":
+           node.kind==="mine"?"zum Abbau im "+node.name:"zur Erforschung von "+node.name;
+  setLog(shipDef(shipId).name+" fliegt "+what+" im System "+sys.name+". Ankunft in "+secs+" Sek.");
+  toast(shipDef(shipId).name+" ist unterwegs nach "+sys.name);
+  beep(520,0.12,"triangle");
+  save();refresh();
+}
+function recall(shipId){
+  var ship=state.ships[shipId];
+  if(!ship||!ship.mission)return;
+  if(ship.status==="returning"||ship.status==="docked")return;
+  startReturn(ship,now(),true);
+  setLog(shipDef(shipId).name+" wurde zurückgerufen und fliegt zur Station.");
+  save();refresh();
+}
+function startReturn(ship,atTime,recalled){
+  var m=ship.mission;if(!m)return;
+  var frac=1;
+  if(ship.status==="outbound"){
+    frac=clamp((atTime-m.departAt)/Math.max(1,(m.arriveAt-m.departAt)),0.15,1);
+  }
+  if(ship.status==="mining"&&m.mineStartAt){
+    collectMined(ship,atTime);
+  }
+  ship.status="returning";
+  m.returnStartAt=atTime;
+  m.returnEndAt=atTime+Math.max(4,Math.round(m.travelSecs*frac))*1000;
+  if(recalled)m.note="Zurückgerufen";
+}
+function collectMined(ship,atTime){
+  var m=ship.mission;if(!m||m.collected)return;
+  var sys=systemById(m.systemId),node=nodeById(sys,m.nodeId);
+  var secs=Math.max(0,(Math.min(atTime,m.phaseEndAt)-m.mineStartAt)/1000);
+  var amount=Math.min(shipCargo(ship),Math.floor(mineRate(ship)*secs),Math.floor(node.amount));
+  node.amount-=amount;
+  m.loot={};m.loot[node.res]=amount;
+  m.xp=Math.round(amount/18);
+  m.collected=true;
+  state.stats.mined+=amount;
+}
+function arrive(ship){
+  var m=ship.mission,sys=systemById(m.systemId),node=nodeById(sys,m.nodeId),t=m.arriveAt;
+  var d=shipDef(ship.id);
+  if(m.kind==="enemy"){
+    if(node.respawnAt>t){ /* schon weg */ startReturn(ship,t,false);return; }
+    ship.status="battle";
+    m.phaseEndAt=t+9000;
+    var sp=shipPower(ship),ep=node.power;
+    var winChance=clamp(0.5+(sp-ep)/(sp+ep)*1.15,0.06,0.97);
+    m.willWin=Math.random()<winChance;
+    m.enemyPower=ep;m.shipPowerAtStart=sp;
+    var dmgFrac=m.willWin?clamp(ep/sp*0.34,0.05,0.55):clamp(0.55+ep/sp*0.2,0.6,0.88);
+    m.damage=Math.round(shipMaxHull(ship)*dmgFrac*(0.85+Math.random()*0.3));
+    setLog(d.name+" kämpft im System "+sys.name+" gegen "+node.name+" (Stärke "+ep+") …");
+    beep(220,0.2,"sawtooth");
+  }else if(m.kind==="mine"){
+    ship.status="mining";
+    m.mineStartAt=t;m.collected=false;
+    var secs=Math.ceil(shipCargo(ship)/mineRate(ship));
+    m.phaseEndAt=t+secs*1000;
+    setLog(d.name+" baut im System "+sys.name+" "+RES[node.res].name+" ab. Laderaum voll in ca. "+fmtTime(secs*1000)+".");
+    beep(392,0.15,"triangle");
+  }else{
+    ship.status="scanning";
+    var scanSecs=d.spec==="forschung"?7:13;
+    m.phaseEndAt=t+scanSecs*1000;
+    setLog(d.name+" erforscht "+node.name+" im System "+sys.name+" …");
+    beep(660,0.15);
+  }
+}
+function finishPhase(ship){
+  var m=ship.mission,sys=systemById(m.systemId),node=nodeById(sys,m.nodeId),t=m.phaseEndAt;
+  var d=shipDef(ship.id);
+  if(m.kind==="enemy"){
+    ship.hull=Math.max(Math.round(shipMaxHull(ship)*0.08),ship.hull-m.damage);
+    if(m.willWin){
+      node.respawnAt=t+(4+node.level)*60*1000;
+      node.power=Math.round(node.power*1.12)+8; /* nächster Feind etwas stärker */
+      var loot={stahl:60+node.level*45,gas:25+node.level*20};
+      if(Math.random()<0.55)loot.kristall=8+node.level*6;
+      m.loot=loot;m.xp=18+node.level*10;
+      state.stats.battlesWon++;
+      m.note="Sieg gegen "+node.name+"! Beute an Bord: "+lootText(loot)+". Schaden: "+m.damage+" Hülle.";
+      toast("Sieg! "+d.name+" hat "+node.name+" besiegt.");
+      beep(784,0.2);setTimeout(function(){beep(1046,0.25);},160);
+      /* Chance auf Offizier */
+      if(Math.random()<0.14)recruitOfficer(true);
+    }else{
+      m.loot={};m.xp=6;
+      m.note=d.name+" musste sich gegen "+node.name+" zurückziehen. Schaden: "+m.damage+" Hülle. Reparieren und stärker wiederkommen!";
+      toast(d.name+" wurde zurückgeschlagen und kehrt beschädigt zurück.");
+      beep(196,0.35,"sawtooth");
+    }
+    gainXp(m.xp);m.xp=0;
+  }else if(m.kind==="mine"){
+    collectMined(ship,t);
+    m.note=d.name+" hat den Laderaum gefüllt: "+lootText(m.loot)+".";
+    toast(d.name+": Laderaum voll, Rückflug zur Station.");
+    beep(587,0.18);
+  }else{
+    node.cooldownAt=t+3*60*1000;
+    var bonus=1+officerBonus(ship,"forschung")+(d.spec==="forschung"?0.6:0);
+    var loot2={kristall:Math.round((14+node.level*9)*bonus*researchBonus())};
+    if(Math.random()<0.7)loot2.gas=Math.round((30+node.level*22)*bonus);
+    if(Math.random()<0.4)loot2.energie=25+node.level*10;
+    m.loot=loot2;
+    state.stats.explores++;
+    m.note="Forschung auf "+node.name+" abgeschlossen: "+lootText(loot2)+".";
+    toast("Planet "+node.name+" erforscht: "+lootText(loot2));
+    gainXp(16+node.level*8);
+    beep(880,0.2);
+    if(Math.random()<0.1)recruitOfficer(true);
+  }
+  startReturn(ship,t,false);
+}
+function finishReturn(ship){
+  var m=ship.mission,d=shipDef(ship.id);
+  var got=gain(m.loot||{});
+  if(m.xp)gainXp(m.xp);
+  ship.status="docked";ship.mission=null;
+  var msg=d.name+" ist zurück an der Station.";
+  if(Object.keys(got).length)msg+=" Eingelagert: "+lootText(got)+".";
+  if(m.note)msg=m.note+" "+msg;
+  setLog(msg);
+  toast(d.name+" ist zurück an der Station");
+  beep(659,0.15);
+}
+function upgradeBuilding(id){
+  var lvl=state.buildings[id];
+  if(lvl>=5){toast("Maximalstufe erreicht.");return;}
+  if(state.buildJobs[id])return;
+  if(id!=="kommando"&&lvl>=state.buildings.kommando){
+    toast("Erst die Kommandozentrale auf Stufe "+(lvl+1)+" ausbauen.");return;
+  }
+  var cost=buildingCost(id,lvl+1);
+  if(!canAfford(cost)){toast("Nicht genug Rohstoffe für den Ausbau.");return;}
+  pay(cost);
+  state.buildJobs[id]={endAt:now()+buildingTime(lvl+1),target:lvl+1};
+  setLog(buildingDef(id).name+" wird auf Stufe "+(lvl+1)+" ausgebaut ("+fmtTime(buildingTime(lvl+1))+").");
+  beep(440,0.15,"triangle");
+  save();refresh();
+}
+function upgradeShip(id){
+  var ship=state.ships[id],d=shipDef(id);
+  if(!ship.owned||ship.status!=="docked")return;
+  if(ship.level>=maxShipLevel()){toast("Erst die Schiffswerft ausbauen für höhere Level.");return;}
+  var cost=shipUpgradeCost(ship);
+  if(!canAfford(cost)){toast("Nicht genug Rohstoffe für das Schiffs-Upgrade.");return;}
+  pay(cost);ship.level++;
+  ship.hull=Math.min(shipMaxHull(ship),ship.hull+Math.round(d.hull*0.22));
+  state.stats.shipLevels++;
+  gainXp(12);
+  toast(d.name+" ist jetzt Level "+ship.level+" (Stärke "+shipPower(ship)+")");
+  setLog(d.name+" wurde auf Level "+ship.level+" verbessert.");
+  beep(784,0.18);
+  save();refresh();
+}
+function shipUpgradeCost(ship){
+  var f=Math.pow(1.55,ship.level-1);
+  return {stahl:Math.round(120*f/5)*5,gas:Math.round(45*f/5)*5,kristall:ship.level>=3?Math.round(15*f/5)*5:0};
+}
+function repairCost(ship){
+  var missing=shipMaxHull(ship)-ship.hull;
+  var f=1-(state.buildings.reparatur-1)*0.15;
+  return {stahl:Math.max(5,Math.round(missing*0.55*f))};
+}
+function repairTime(ship){
+  var missing=shipMaxHull(ship)-ship.hull;
+  var f=1-(state.buildings.reparatur-1)*0.15;
+  return Math.max(4000,missing*55*f);
+}
+function repairShip(id){
+  var ship=state.ships[id];
+  if(!ship.owned||ship.status!=="docked")return;
+  if(ship.hull>=shipMaxHull(ship)){toast("Die Hülle ist schon in Ordnung.");return;}
+  var cost=repairCost(ship);
+  if(!canAfford(cost)){toast("Nicht genug Stahl für die Reparatur.");return;}
+  pay(cost);
+  ship.status="repairing";
+  ship.repairEndAt=now()+repairTime(ship);
+  setLog(shipDef(id).name+" wird im Reparaturdock instand gesetzt ("+fmtTime(repairTime(ship))+").");
+  beep(494,0.15,"triangle");
+  save();refresh();
+}
+function buildShip(id){
+  var d=shipDef(id),ship=state.ships[id];
+  if(ship.owned)return;
+  if(state.buildings.werft<d.needsWerft){toast("Dafür brauchst du die Schiffswerft Stufe "+d.needsWerft+".");return;}
+  if(!canAfford(d.buildCost)){toast("Nicht genug Rohstoffe für den Bau.");return;}
+  pay(d.buildCost);
+  ship.owned=true;ship.hull=shipMaxHull(ship);ship.status="docked";
+  gainXp(40);
+  toast("Neues Schiff gebaut: "+d.name+" (Stärke "+shipPower(ship)+")");
+  setLog(d.name+" wurde in der Werft fertiggestellt und ist einsatzbereit.");
+  beep(880,0.25);
+  save();refresh();
+}
+function recruitOfficer(free){
+  var owned=Object.keys(state.officers);
+  var pool=OFFICER_DEFS.filter(function(o){return !state.officers[o.id];});
+  var chosen;
+  if(pool.length&&Math.random()<0.8){
+    /* Seltene seltener */
+    var weights=pool.map(function(o){return o.rarity==="Legendär"?1:o.rarity==="Selten"?3:6;});
+    var sum=weights.reduce(function(a,b){return a+b;},0),r=Math.random()*sum;
+    chosen=pool[0];
+    for(var i=0;i<pool.length;i++){r-=weights[i];if(r<=0){chosen=pool[i];break;}}
+    state.officers[chosen.id]=1;
+    toast("Neuer Offizier: "+chosen.name+" ("+chosen.role+", +"+chosen.per+" % "+BONUS_NAME[chosen.bonus]+")");
+    setLog(chosen.name+" hat sich deiner Flotte angeschlossen. Weise den Offizier in der Flotte einem Schiff zu.");
+  }else{
+    chosen=officerDef(pick(Math.random,owned));
+    state.officers[chosen.id]++;
+    toast(chosen.name+" steigt auf Stufe "+state.officers[chosen.id]+" – Bonus wächst!");
+    setLog(chosen.name+" wurde befördert (Stufe "+state.officers[chosen.id]+").");
+  }
+  if(!free)state.stats.recruited++;
+  beep(988,0.22);
+  return chosen;
+}
+function recruitPaid(){
+  var cost={kristall:45};
+  if(!canAfford(cost)){toast("Anwerben kostet 45 Kristall – erforsche Planeten oder besiege Feinde für mehr.");return;}
+  pay(cost);
+  recruitOfficer(false);
+  gainXp(10);
+  save();refresh();
+}
+function assignOfficer(shipId,officerId){
+  Object.keys(state.ships).forEach(function(id){
+    if(state.ships[id].officer===officerId&&id!==shipId)state.ships[id].officer=null;
+  });
+  state.ships[shipId].officer=officerId||null;
+  if(officerId)setLog(officerDef(officerId).name+" kommandiert jetzt die "+shipDef(shipId).name+".");
+  beep(660,0.1);
+  save();refresh();
+}
+function claimMission(id){
+  var m=null;
+  MISSIONS.forEach(function(x){if(x.id===id)m=x;});
+  if(!m||state.missionsClaimed[id]||statValue(m.stat)<m.target)return;
+  state.missionsClaimed[id]=true;
+  var got=gain(m.reward);
+  toast("Mission „"+m.name+"“ abgeschlossen: "+lootText(got));
+  setLog("Missionsbelohnung erhalten: "+lootText(got)+".");
+  gainXp(m.xp);
+  beep(1046,0.25);
+  save();refresh();
+}
+function claimDaily(){
+  if(!dailyAvailable())return;
+  var yesterday=new Date(Date.now()-86400000);
+  var yStr=yesterday.getFullYear()+"-"+(yesterday.getMonth()+1)+"-"+yesterday.getDate();
+  state.daily.streak=(state.daily.last===yStr)?state.daily.streak+1:1;
+  state.daily.last=todayStr();
+  var f=1+Math.min(state.daily.streak-1,6)*0.25;
+  var reward={stahl:Math.round(220*f),kristall:Math.round(45*f),gas:Math.round(130*f),energie:Math.round(90*f)};
+  var got=gain(reward);
+  toast("Tagesbelohnung (Tag "+state.daily.streak+"): "+lootText(got));
+  setLog("Tagesbelohnung abgeholt: "+lootText(got)+". Morgen gibt es die nächste.");
+  gainXp(20);
+  beep(1174,0.28);
+  save();refresh();
+}
+
+/* ================= Zeitverarbeitung ================= */
+function processTimers(){
+  var t=now(),changed=false;
+  /* Energie-Regeneration + Minen füllen sich */
+  var dtMin=Math.max(0,(t-state.lastTick)/60000);
+  if(dtMin>0){
+    state.res.energie=Math.min(cap(),state.res.energie+dtMin*(2.2+state.buildings.kommando*0.5));
+    state.systems.forEach(function(sys){
+      sys.nodes.forEach(function(n){
+        if(n.kind==="mine")n.amount=Math.min(n.maxAmount,n.amount+dtMin*14);
+      });
+    });
+    state.lastTick=t;
+  }
+  /* Gebäude */
+  Object.keys(state.buildJobs).forEach(function(id){
+    var job=state.buildJobs[id];
+    if(t>=job.endAt){
+      state.buildings[id]=job.target;
+      delete state.buildJobs[id];
+      state.stats.upgrades++;
+      gainXp(25);
+      toast(buildingDef(id).name+" ist jetzt Stufe "+job.target+"!");
+      setLog(buildingDef(id).name+" wurde auf Stufe "+job.target+" ausgebaut.");
+      beep(880,0.22);
+      changed=true;
+    }
+  });
+  /* Schiffe (auch mehrere Schritte nach Abwesenheit) */
+  Object.keys(state.ships).forEach(function(id){
+    var ship=state.ships[id],guard=0;
+    while(guard++<8){
+      if(ship.status==="repairing"&&t>=ship.repairEndAt){
+        ship.hull=shipMaxHull(ship);ship.status="docked";
+        toast(shipDef(id).name+" ist repariert und einsatzbereit.");
+        setLog(shipDef(id).name+" wurde vollständig repariert.");
+        beep(740,0.18);changed=true;continue;
+      }
+      if(!ship.mission)break;
+      var m=ship.mission;
+      if(ship.status==="outbound"&&t>=m.arriveAt){arrive(ship);changed=true;continue;}
+      if((ship.status==="battle"||ship.status==="mining"||ship.status==="scanning")&&t>=m.phaseEndAt){finishPhase(ship);changed=true;continue;}
+      if(ship.status==="returning"&&t>=m.returnEndAt){finishReturn(ship);changed=true;continue;}
+      break;
+    }
+  });
+  if(changed){save();refresh();}
+  return changed;
+}
+
+/* ================= Anzeige ================= */
+var panel=document.getElementById("panel");
+var hintText=document.getElementById("hintText");
+var toastEl=document.getElementById("toast");
+var toastTimer=null;
+function toast(msg){
+  toastEl.textContent=msg;toastEl.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(function(){toastEl.classList.remove("show");},3400);
+}
+var audioCtx=null;
+function beep(freq,dur,type){
+  if(!ui.sound)return;
+  try{
+    if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+    if(audioCtx.state==="suspended")audioCtx.resume();
+    var o=audioCtx.createOscillator(),g=audioCtx.createGain();
+    o.type=type||"sine";o.frequency.value=freq;
+    g.gain.setValueAtTime(0.1,audioCtx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001,audioCtx.currentTime+(dur||0.15));
+    o.connect(g);g.connect(audioCtx.destination);
+    o.start();o.stop(audioCtx.currentTime+(dur||0.15));
+  }catch(e){}
+}
+function refresh(){
+  renderHud();renderTabs();renderHint();renderPanel();
+  document.getElementById("log").textContent=state.log||"";
+}
+function renderHud(){
+  document.getElementById("cmdLine").innerHTML="Kommandant Stufe <b>"+state.cmdLevel+"</b> · "+fmt(state.cmdXp)+" / "+fmt(state.cmdLevel*120)+" EP";
+  document.getElementById("xpFill").style.width=clamp(state.cmdXp/(state.cmdLevel*120)*100,0,100)+"%";
+  document.getElementById("hud").innerHTML=RES_KEYS.map(function(k){
+    return '<div class="stat"><span class="dot" style="background:'+RES[k].color+'"></span><span><span class="lab">'+RES[k].name+'</span><br><span class="val">'+fmt(state.res[k])+' <small>/ '+fmt(cap())+'</small></span></span></div>';
+  }).join("");
+}
+function renderTabs(){
+  var badges={missionen:claimableMissions()+(dailyAvailable()?1:0)};
+  document.querySelectorAll("#tabs button").forEach(function(b){
+    var tab=b.getAttribute("data-tab");
+    b.classList.toggle("on",ui.tab===tab);
+    var old=b.querySelector(".badge");if(old)old.remove();
+    if(badges[tab]){
+      var s=document.createElement("span");s.className="badge";s.textContent=badges[tab];b.appendChild(s);
+    }
+  });
+}
+function activeShips(){
+  return SHIP_DEFS.map(function(d){return state.ships[d.id];}).filter(function(s){return s.owned&&s.status!=="docked";});
+}
+function shipStatusText(ship){
+  var d=shipDef(ship.id);
+  if(ship.status==="docked")return "An der Station";
+  if(ship.status==="repairing")return "In Reparatur · noch "+fmtTime(ship.repairEndAt-now());
+  var m=ship.mission;if(!m)return ship.status;
+  var sys=systemById(m.systemId),node=nodeById(sys,m.nodeId);
+  if(ship.status==="outbound")return "Fliegt nach "+sys.name+" · Ankunft in "+fmtTime(m.arriveAt-now());
+  if(ship.status==="battle")return "Kämpft gegen "+node.name+" in "+sys.name+" · noch "+fmtTime(m.phaseEndAt-now());
+  if(ship.status==="mining"){
+    var loaded=Math.min(shipCargo(ship),Math.floor(mineRate(ship)*Math.max(0,(now()-m.mineStartAt)/1000)));
+    return "Baut "+RES[node.res].name+" ab in "+sys.name+" · "+fmt(loaded)+" / "+fmt(shipCargo(ship))+" geladen";
+  }
+  if(ship.status==="scanning")return "Erforscht "+node.name+" in "+sys.name+" · noch "+fmtTime(m.phaseEndAt-now());
+  if(ship.status==="returning")return "Rückflug zur Station · Ankunft in "+fmtTime(m.returnEndAt-now());
+  return ship.status;
+}
+function renderHint(){
+  var act=activeShips();
+  if(act.length){
+    hintText.textContent=act.map(function(s){return shipDef(s.id).name+": "+shipStatusText(s);}).join("  ·  ");
+    return;
+  }
+  if(claimableMissions()>0){hintText.textContent="Eine Mission ist fertig – hole dir die Belohnung im Reiter „Missionen“.";return;}
+  if(dailyAvailable()){hintText.textContent="Deine Tagesbelohnung wartet im Reiter „Missionen“ auf dich.";return;}
+  var damaged=SHIP_DEFS.map(function(d){return state.ships[d.id];}).filter(function(s){return s.owned&&s.status==="docked"&&s.hull<shipMaxHull(s)*0.55;});
+  if(damaged.length){hintText.textContent=shipDef(damaged[0].id).name+" ist beschädigt – repariere das Schiff im Reiter „Flotte“.";return;}
+  if(ui.tab==="galaxie")hintText.textContent="Tippe ein System auf der Karte an, dann sende ein Schiff zu einem Ziel.";
+  else if(ui.tab==="station")hintText.textContent="Baue deine Station aus oder sende Schiffe über die Galaxie-Karte los.";
+  else if(ui.tab==="flotte")hintText.textContent="Verbessere Schiffe, repariere sie und weise Offiziere zu.";
+  else hintText.textContent="Erledige Missionen für Rohstoffe und Kommandanten-EP.";
+}
+function renderPanel(){
+  if(ui.tab==="station")renderStation();
+  else if(ui.tab==="galaxie")renderGalaxyPanel();
+  else if(ui.tab==="flotte")renderFleet();
+  else renderMissions();
+}
+function renderStation(){
+  var html="<h2>Deine Station im Plejaden-System</h2>"+
+    '<p class="sub">Baue Gebäude aus, um stärkere Schiffe, mehr Lagerplatz und schnellere Reparaturen zu bekommen. Energie lädt sich hier laufend wieder auf.</p><div class="grid">';
+  BUILDINGS.forEach(function(b){
+    var lvl=state.buildings[b.id],job=state.buildJobs[b.id];
+    html+='<div class="card"><h3>'+esc(b.name)+' <span class="lvl">Stufe '+lvl+'</span></h3>'+
+      '<div class="kind">'+esc(b.desc)+'</div>'+
+      '<div class="facts"><span class="fact">Wirkung <b>'+esc(b.effect(lvl))+'</b></span></div>';
+    if(job){
+      var total=buildingTime(job.target),left=job.endAt-now();
+      html+='<div class="bar prog"><div style="width:'+clamp(100-left/total*100,0,100)+'%"></div></div>'+
+        '<p class="cost">Ausbau auf Stufe '+job.target+' läuft · noch <span data-until="'+job.endAt+'">'+fmtTime(left)+'</span></p>';
+    }else if(lvl>=5){
+      html+='<p class="cost">Maximalstufe erreicht.</p>';
+    }else{
+      var cost=buildingCost(b.id,lvl+1);
+      var gated=b.id!=="kommando"&&lvl>=state.buildings.kommando;
+      html+='<p class="cost">Ausbau auf Stufe '+(lvl+1)+' ('+fmtTime(buildingTime(lvl+1))+'): '+costText(cost)+
+        (gated?'<br><span class="no">Zuerst Kommandozentrale auf Stufe '+(lvl+1)+' ausbauen.</span>':"")+'</p>'+
+        '<div class="actions"><button class="act" data-upgrade-building="'+b.id+'" '+((gated||!canAfford(cost))?"disabled":"")+'>Auf Stufe '+(lvl+1)+' ausbauen</button></div>';
+    }
+    html+="</div>";
+  });
+  html+="</div>";
+  panel.innerHTML=html;
+  panel.querySelectorAll("[data-upgrade-building]").forEach(function(el){
+    el.addEventListener("click",function(){upgradeBuilding(el.getAttribute("data-upgrade-building"));});
+  });
+}
+function readyShips(){
+  return SHIP_DEFS.map(function(d){return state.ships[d.id];})
+    .filter(function(s){return s.owned&&s.status==="docked"&&s.hull>=shipMaxHull(s)*0.2;});
+}
+function renderGalaxyPanel(){
+  var sys=systemById(ui.systemId);
+  if(ui.view!=="system"){
+    panel.innerHTML="<h2>Galaxiekarte</h2>"+
+      '<p class="sub">Tippe ein Sternensystem auf der Karte an. Je weiter weg, desto stärker die Feinde – und desto größer die Beute. Deine Station steht im Plejaden-System.</p>'+
+      '<div class="grid">'+state.systems.map(function(s){
+        var enemies=s.nodes.filter(function(n){return n.kind==="enemy"&&n.respawnAt<=now();}).length;
+        return '<div class="card'+(s.id===ui.systemId?" sel":"")+'"><h3>'+esc(s.name)+(s.home?' <span class="tag bereit">Deine Station</span>':"")+'</h3>'+
+          '<div class="kind">Gefahrenstufe '+s.tier+' · '+enemies+' Feinde · Flugenergie '+energyCost(s)+'</div>'+
+          '<div class="actions"><button class="ghost" data-open-system="'+s.id+'">System ansehen</button></div></div>';
+      }).join("")+"</div>";
+    wireOpenSystem();
+    return;
+  }
+  var ready=readyShips();
+  var html="<h2>System "+esc(sys.name)+(sys.home?" – deine Station":"")+"</h2>"+
+    '<p class="sub">Gefahrenstufe '+sys.tier+'. Wähle ein Ziel und sende ein freies Schiff. '+
+    (ready.length?ready.length+" Schiff(e) bereit.":"Gerade ist kein Schiff frei – warte auf die Rückkehr oder repariere in der Flotte.")+'</p>'+
+    '<div class="actions" style="margin-bottom:12px"><button class="ghost" id="btnBackGalaxy">Zur Galaxiekarte</button></div>';
+  var groups=[
+    {kind:"enemy",title:"Feindschiffe – kämpfen und Beute holen"},
+    {kind:"mine",title:"Minenfelder – Rohstoffe abbauen"},
+    {kind:"planet",title:"Planeten – erforschen und Schätze finden"}
+  ];
+  groups.forEach(function(g){
+    html+='<div class="section-title">'+g.title+'</div><div class="grid">';
+    sys.nodes.filter(function(n){return n.kind===g.kind;}).forEach(function(node){
+      html+=nodeCard(sys,node,ready);
+    });
+    html+="</div>";
+  });
+  panel.innerHTML=html;
+  document.getElementById("btnBackGalaxy").addEventListener("click",function(){
+    ui.view="galaxy";beep(440,0.08);refresh();
+  });
+  panel.querySelectorAll("[data-send]").forEach(function(el){
+    el.addEventListener("click",function(){
+      var parts=el.getAttribute("data-send").split(":");
+      dispatch(parts[0],sys.id,parts[1]);
+    });
+  });
+  panel.querySelectorAll("[data-recall]").forEach(function(el){
+    el.addEventListener("click",function(){recall(el.getAttribute("data-recall"));});
+  });
+}
+function wireOpenSystem(){
+  panel.querySelectorAll("[data-open-system]").forEach(function(el){
+    el.addEventListener("click",function(){
+      ui.systemId=parseInt(el.getAttribute("data-open-system"),10);
+      ui.view="system";beep(660,0.08);refresh();
+    });
+  });
+}
+function nodeCard(sys,node,ready){
+  var t=now(),html='<div class="card'+(ui.nodeId===node.id?" sel":"")+'">';
+  var busyShip=activeShips().filter(function(s){return s.mission&&s.mission.systemId===sys.id&&s.mission.nodeId===node.id;})[0];
+  if(node.kind==="enemy"){
+    var gone=node.respawnAt>t;
+    html+="<h3>"+esc(node.name)+' <span class="lvl">Stufe '+node.level+'</span></h3>'+
+      '<div class="kind">Feindschiff in '+esc(sys.name)+'</div>'+
+      '<div class="facts"><span class="fact warn">Stärke <b>'+node.power+'</b></span>'+
+      '<span class="fact">Beute <b>Stahl, Gas'+(node.level>=2?", oft Kristall":"")+'</b></span></div>';
+    if(gone)html+='<p class="cost">Besiegt. Ein neuer Feind erscheint in <span data-until="'+node.respawnAt+'">'+fmtTime(node.respawnAt-t)+'</span> – etwas stärker als vorher.</p>';
+  }else if(node.kind==="mine"){
+    html+="<h3>"+esc(node.name)+' <span class="lvl">Stufe '+node.level+'</span></h3>'+
+      '<div class="kind">Hier lädt ein Schiff '+RES[node.res].name+' in den Laderaum. Bergbauschiffe sind am schnellsten und laden am meisten.</div>'+
+      '<div class="facts"><span class="fact">Vorrat <b>'+fmt(node.amount)+' / '+fmt(node.maxAmount)+'</b></span></div>'+
+      '<div class="bar prog"><div style="width:'+clamp(node.amount/node.maxAmount*100,0,100)+'%"></div></div>';
+    if(node.amount<10)html+='<p class="cost">Fast leer – das Feld füllt sich langsam wieder.</p>';
+  }else{
+    var cd=node.cooldownAt>t;
+    html+="<h3>"+esc(node.name)+' <span class="lvl">Stufe '+node.level+'</span></h3>'+
+      '<div class="kind">'+esc(node.planetKind)+' · Forschung bringt vor allem Kristall.</div>'+
+      '<div class="facts"><span class="fact">Funde <b>Kristall, Gas, Energie</b></span></div>';
+    if(cd)html+='<p class="cost">Gerade erforscht. Neue Funde in <span data-until="'+node.cooldownAt+'">'+fmtTime(node.cooldownAt-t)+'</span>.</p>';
+  }
+  if(busyShip){
+    html+='<p class="cost"><b>'+esc(shipDef(busyShip.id).name)+'</b>: '+esc(shipStatusText(busyShip))+'</p>'+
+      '<div class="actions"><button class="ghost" data-recall="'+busyShip.id+'">Schiff zurückrufen</button></div>';
+  }else if(node.kind==="enemy"&&node.respawnAt>t||node.kind==="planet"&&node.cooldownAt>t||node.kind==="mine"&&node.amount<10){
+    /* kein Senden möglich */
+  }else if(!ready.length){
+    html+='<p class="cost">Kein Schiff frei.</p>';
+  }else{
+    html+='<div class="actions">'+ready.map(function(ship){
+      var d=shipDef(ship.id),secs=travelSeconds(ship,sys);
+      var label="Senden: "+d.name;
+      var extra="";
+      if(node.kind==="enemy"){
+        var p=shipPower(ship);
+        extra=" · Stärke "+p+(p>=node.power?" (gute Chancen)":p>=node.power*0.75?" (knapp!)":" (gefährlich!)");
+      }else if(node.kind==="mine"){
+        extra=" · lädt "+fmt(shipCargo(ship))+" "+RES[node.res].name;
+      }else{
+        extra=d.spec==="forschung"?" · Forschungsspezialist":"";
+      }
+      return '<button class="'+(node.kind==="enemy"?"act danger":"act")+'" data-send="'+ship.id+":"+node.id+'">'+esc(label)+'<br><small>Flug '+secs+' Sek.'+esc(extra)+'</small></button>';
+    }).join("")+"</div>";
+  }
+  html+="</div>";
+  return html;
+}
+function renderFleet(){
+  var html="<h2>Deine Flotte</h2>"+
+    '<p class="sub">Kampfschiffe besiegen Feinde, Bergbauschiffe laden Rohstoffe, Forschungsschiffe finden Schätze. Weise jedem Schiff einen Offizier zu – der Bonus wirkt sofort.</p><div class="grid">';
+  SHIP_DEFS.forEach(function(d){
+    var ship=state.ships[d.id];
+    if(!ship.owned){
+      html+='<div class="card"><h3>'+esc(d.name)+' <span class="tag '+d.spec+'">'+d.specName+'</span></h3>'+
+        '<div class="kind">'+esc(d.desc)+'</div>'+
+        '<div class="facts"><span class="fact">Stärke <b>ca. '+Math.round(d.power*1.3*(1+state.buildings.kommando*0.04))+'</b></span>'+
+        '<span class="fact">Hülle <b>'+d.hull+'</b></span></div>'+
+        '<p class="cost">Bau in der Schiffswerft (Stufe '+d.needsWerft+' nötig, du hast Stufe '+state.buildings.werft+'): '+costText(d.buildCost)+'</p>'+
+        '<div class="actions"><button class="act gold" data-build-ship="'+d.id+'" '+((state.buildings.werft<d.needsWerft||!canAfford(d.buildCost))?"disabled":"")+'>'+esc(d.name)+' bauen</button></div></div>';
+      return;
+    }
+    var maxHull=shipMaxHull(ship),hullPct=clamp(ship.hull/maxHull*100,0,100);
+    var statusTag=ship.status==="docked"?'<span class="tag bereit">Bereit</span>':'<span class="tag unterwegs">Im Einsatz</span>';
+    html+='<div class="card"><h3>'+esc(d.name)+' <span class="lvl">Level '+ship.level+'</span> <span class="tag '+d.spec+'">'+d.specName+'</span> '+statusTag+'</h3>'+
+      '<div class="kind">'+esc(d.desc)+'<br><b>'+esc(shipStatusText(ship))+'</b></div>'+
+      '<div class="facts"><span class="fact">Stärke <b>'+shipPower(ship)+'</b></span>'+
+      '<span class="fact">Hülle <b>'+fmt(ship.hull)+' / '+fmt(maxHull)+'</b></span>'+
+      '<span class="fact">Laderaum <b>'+fmt(shipCargo(ship))+'</b></span>'+
+      (d.spec==="bergbau"?'<span class="fact">Abbau <b>'+mineRate(ship).toFixed(1).replace(".",",")+' / Sek.</b></span>':"")+
+      '</div>'+
+      '<div class="bar hp'+(hullPct<45?" low":"")+'"><div style="width:'+hullPct+'%"></div></div>';
+    /* Offizier-Auswahl */
+    html+='<select class="officer" data-officer-for="'+d.id+'" aria-label="Offizier für '+esc(d.name)+'">'+
+      '<option value="">Kein Offizier</option>'+
+      OFFICER_DEFS.filter(function(o){return state.officers[o.id];}).map(function(o){
+        var lvl=state.officers[o.id];
+        var bonus=Math.round(o.per*(1+(lvl-1)*0.5));
+        return '<option value="'+o.id+'"'+(ship.officer===o.id?" selected":"")+'>'+esc(o.name)+' (Stufe '+lvl+') · +'+bonus+' % '+BONUS_NAME[o.bonus]+'</option>';
+      }).join("")+"</select>";
+    if(ship.status==="docked"){
+      var upCost=shipUpgradeCost(ship);
+      var maxed=ship.level>=maxShipLevel();
+      html+='<p class="cost">'+(maxed?"Höchstes Level für deine Werft-Stufe. Schiffswerft ausbauen für mehr.":
+        "Verbesserung auf Level "+(ship.level+1)+": "+costText(upCost))+'</p>'+
+        '<div class="actions">'+
+        '<button class="act" data-upgrade-ship="'+d.id+'" '+((maxed||!canAfford(upCost))?"disabled":"")+'>Schiff verbessern</button>';
+      if(ship.hull<maxHull){
+        var rc=repairCost(ship);
+        html+='<button class="ghost" data-repair-ship="'+d.id+'" '+(canAfford(rc)?"":"disabled")+'>Reparieren ('+costText(rc)+', '+fmtTime(repairTime(ship))+')</button>';
+      }
+      html+="</div>";
+    }else if(ship.status==="repairing"){
+      html+='<p class="cost">Reparatur läuft · noch <span data-until="'+ship.repairEndAt+'">'+fmtTime(ship.repairEndAt-now())+'</span></p>';
+    }else{
+      html+='<div class="actions"><button class="ghost" data-recall="'+d.id+'">Zur Station zurückrufen</button></div>';
+    }
+    html+="</div>";
+  });
+  html+="</div>";
+  /* Offiziere */
+  html+='<div class="section-title">Offiziere</div>'+
+    '<p class="sub">Offiziere geben Boni, wenn sie einem Schiff zugewiesen sind (Auswahl oben bei jedem Schiff). Anwerben kostet 45 Kristall – manchmal steigt stattdessen ein vorhandener Offizier auf.</p>'+
+    '<div class="actions" style="margin-bottom:12px"><button class="act gold" id="btnRecruit" '+(state.res.kristall>=45?"":"disabled")+'>Neuen Offizier anwerben (45 Kristall)</button></div>'+
+    '<div class="grid">';
+  OFFICER_DEFS.forEach(function(o){
+    var lvl=state.officers[o.id];
+    if(!lvl){
+      html+='<div class="card officer-card"><div class="row"><div class="avatar" style="background:rgba(120,140,175,.35);color:#c3d2ea">?</div>'+
+        '<div class="grow"><h3>Noch nicht angeworben</h3><div class="kind">'+esc(o.role)+' · <span class="rarity">'+o.rarity+'</span></div>'+
+        '<div class="facts"><span class="fact">Bonus <b>+'+o.per+' % '+BONUS_NAME[o.bonus]+'</b></span></div></div></div></div>';
+      return;
+    }
+    var assigned=null;
+    SHIP_DEFS.forEach(function(d){if(state.ships[d.id].officer===o.id)assigned=d.name;});
+    var initials=o.name.split(" ").map(function(w){return w[0];}).join("");
+    html+='<div class="card officer-card"><div class="row"><div class="avatar" style="background:'+o.color+'">'+initials+'</div>'+
+      '<div class="grow"><h3>'+esc(o.name)+' <span class="lvl">Stufe '+lvl+'</span></h3>'+
+      '<div class="kind">'+esc(o.role)+' · <span class="rarity">'+o.rarity+'</span>'+(assigned?" · kommandiert die "+esc(assigned):" · ohne Schiff")+'</div>'+
+      '<div class="facts"><span class="fact">Bonus <b>+'+Math.round(o.per*(1+(lvl-1)*0.5))+' % '+BONUS_NAME[o.bonus]+'</b></span></div>'+
+      "</div></div></div>";
+  });
+  html+="</div>";
+  panel.innerHTML=html;
+  panel.querySelectorAll("[data-upgrade-ship]").forEach(function(el){el.addEventListener("click",function(){upgradeShip(el.getAttribute("data-upgrade-ship"));});});
+  panel.querySelectorAll("[data-repair-ship]").forEach(function(el){el.addEventListener("click",function(){repairShip(el.getAttribute("data-repair-ship"));});});
+  panel.querySelectorAll("[data-build-ship]").forEach(function(el){el.addEventListener("click",function(){buildShip(el.getAttribute("data-build-ship"));});});
+  panel.querySelectorAll("[data-recall]").forEach(function(el){el.addEventListener("click",function(){recall(el.getAttribute("data-recall"));});});
+  panel.querySelectorAll("[data-officer-for]").forEach(function(el){
+    el.addEventListener("change",function(){assignOfficer(el.getAttribute("data-officer-for"),el.value||null);});
+  });
+  var rb=document.getElementById("btnRecruit");
+  if(rb)rb.addEventListener("click",recruitPaid);
+}
+function renderMissions(){
+  var html="<h2>Missionen & Belohnungen</h2>";
+  html+='<div class="grid"><div class="card"><h3>Tagesbelohnung</h3>'+
+    '<div class="kind">Jeden Tag eine Kiste Rohstoffe. Kommst du an mehreren Tagen hintereinander, wird sie größer (aktuell Tag '+Math.max(1,state.daily.streak)+').</div>';
+  if(dailyAvailable()){
+    html+='<div class="actions"><button class="act gold" id="btnDaily">Tagesbelohnung abholen</button></div>';
+  }else{
+    html+='<p class="cost">Heute schon abgeholt – morgen wartet die nächste.</p>';
+  }
+  html+="</div></div>";
+  html+='<div class="section-title">Aufträge</div><div class="grid">';
+  MISSIONS.forEach(function(m){
+    var val=Math.min(statValue(m.stat),m.target),done=val>=m.target,claimed=state.missionsClaimed[m.id];
+    html+='<div class="card"><h3>'+esc(m.name)+(claimed?' <span class="tag bereit">Erledigt</span>':done?' <span class="tag bergbau">Fertig!</span>':"")+'</h3>'+
+      '<div class="kind">'+esc(m.desc)+' · Fortschritt '+fmt(val)+' / '+fmt(m.target)+'</div>'+
+      '<div class="bar prog"><div style="width:'+clamp(val/m.target*100,0,100)+'%"></div></div>'+
+      '<p class="cost">Belohnung: '+Object.keys(m.reward).map(function(k){return fmt(m.reward[k])+" "+RES[k].name;}).join(" · ")+(m.xp?" · "+m.xp+" EP":"")+'</p>';
+    if(done&&!claimed)html+='<div class="actions"><button class="act gold" data-claim="'+m.id+'">Belohnung abholen</button></div>';
+    html+="</div>";
+  });
+  html+="</div>";
+  panel.innerHTML=html;
+  var db=document.getElementById("btnDaily");
+  if(db)db.addEventListener("click",claimDaily);
+  panel.querySelectorAll("[data-claim]").forEach(function(el){
+    el.addEventListener("click",function(){claimMission(el.getAttribute("data-claim"));});
+  });
+}
+
+/* ================= Zeichnen ================= */
+var canvas=document.getElementById("game"),ctx=canvas.getContext("2d");
+var stage=document.getElementById("stage");
+var viewW=800,viewH=440,animTime=0;
+var bgStars=[],nebulae=[];
+(function(){
+  var rng=mulberry32(4242);
+  for(var i=0;i<200;i++)bgStars.push({x:rng(),y:rng(),r:0.5+rng()*1.4,tw:rng()*6.28});
+  var cols=["rgba(110,70,220,","rgba(0,140,200,","rgba(220,80,160,","rgba(60,200,180,"];
+  for(var j=0;j<6;j++)nebulae.push({x:rng(),y:rng(),r:0.2+rng()*0.25,col:cols[j%4]});
+})();
+function resize(){
+  var rect=stage.getBoundingClientRect();
+  var dpr=Math.min(window.devicePixelRatio||1,2);
+  viewW=rect.width;viewH=rect.height;
+  canvas.width=Math.round(rect.width*dpr);canvas.height=Math.round(rect.height*dpr);
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+}
+window.addEventListener("resize",resize);
+function drawBg(W,H){
+  var g=ctx.createLinearGradient(0,0,0,H);
+  g.addColorStop(0,"#060a1c");g.addColorStop(0.6,"#0a1030");g.addColorStop(1,"#05070f");
+  ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  nebulae.forEach(function(n){
+    var rg=ctx.createRadialGradient(n.x*W,n.y*H,0,n.x*W,n.y*H,n.r*Math.max(W,H));
+    rg.addColorStop(0,n.col+"0.18)");rg.addColorStop(1,n.col+"0)");
+    ctx.fillStyle=rg;ctx.fillRect(0,0,W,H);
+  });
+  bgStars.forEach(function(s){
+    ctx.globalAlpha=0.4+0.6*Math.abs(Math.sin(animTime*0.7+s.tw));
+    ctx.fillStyle="#fff";ctx.beginPath();ctx.arc(s.x*W,s.y*H,s.r,0,6.29);ctx.fill();
+  });
+  ctx.globalAlpha=1;
+}
+function drawShipShape(x,y,s,color,angle){
+  ctx.save();ctx.translate(x,y);ctx.rotate(angle||0);ctx.scale(s,s);
+  ctx.fillStyle=color;
+  ctx.beginPath();
+  ctx.moveTo(28,0);ctx.quadraticCurveTo(12,-14,-16,-12);ctx.lineTo(-25,-4);ctx.lineTo(-25,4);ctx.lineTo(-16,12);
+  ctx.quadraticCurveTo(12,14,28,0);ctx.fill();
+  ctx.fillStyle="rgba(255,255,255,.35)";
+  ctx.beginPath();ctx.ellipse(2,-3,16,6,0,0,6.29);ctx.fill();
+  ctx.fillStyle="#cfeeff";
+  ctx.beginPath();ctx.ellipse(14,-2,7,4.5,0,0,6.29);ctx.fill();
+  ctx.fillStyle="#ffb347";
+  var fl=8+Math.sin(animTime*14+x)*3;
+  ctx.beginPath();ctx.moveTo(-25,-6);ctx.lineTo(-25-fl,-2);ctx.lineTo(-25,2);ctx.closePath();ctx.fill();
+  ctx.beginPath();ctx.moveTo(-25,2);ctx.lineTo(-25-fl,6);ctx.lineTo(-25,10);ctx.closePath();ctx.fill();
+  ctx.restore();
+}
+function label(text,x,y,size,color){
+  ctx.font="900 "+(size||13)+"px Nunito, sans-serif";ctx.textAlign="center";
+  ctx.fillStyle=color||"#fff";ctx.shadowColor="rgba(0,0,0,.85)";ctx.shadowBlur=5;
+  ctx.fillText(text,x,y);ctx.shadowBlur=0;
+}
+function drawStation(W,H){
+  drawBg(W,H);
+  var cx=W/2,cy=H/2,R=Math.min(W,H)*0.30;
+  /* Planet im Hintergrund */
+  var px=W*0.84,py=H*0.8,pr=Math.min(W,H)*0.16;
+  var pg=ctx.createRadialGradient(px-pr*0.4,py-pr*0.4,pr*0.1,px,py,pr*1.15);
+  pg.addColorStop(0,"#8fd8ff");pg.addColorStop(0.55,"#2e7db8");pg.addColorStop(1,"#123a66");
+  ctx.fillStyle=pg;ctx.beginPath();ctx.arc(px,py,pr,0,6.29);ctx.fill();
+  ctx.save();ctx.beginPath();ctx.arc(px,py,pr,0,6.29);ctx.clip();
+  ctx.globalAlpha=0.3;ctx.fillStyle="#2e9d5c";
+  ctx.beginPath();ctx.ellipse(px-pr*0.25,py-pr*0.2,pr*0.55,pr*0.32,0.4,0,6.29);ctx.fill();
+  ctx.beginPath();ctx.ellipse(px+pr*0.35,py+pr*0.35,pr*0.45,pr*0.26,-0.3,0,6.29);ctx.fill();
+  ctx.restore();ctx.globalAlpha=1;
+  /* Stationsring */
+  ctx.save();ctx.translate(cx,cy);
+  ctx.rotate(Math.sin(animTime*0.08)*0.04);
+  ctx.strokeStyle="rgba(140,200,255,.9)";ctx.lineWidth=R*0.13;
+  ctx.beginPath();ctx.ellipse(0,0,R,R*0.42,0,0,6.29);ctx.stroke();
+  ctx.strokeStyle="rgba(255,217,160,.85)";ctx.lineWidth=R*0.045;
+  ctx.beginPath();ctx.ellipse(0,0,R*1.09,R*0.46,0,0,6.29);ctx.stroke();
+  /* Module am Ring = Gebäude */
+  BUILDINGS.forEach(function(b,i){
+    var a=i/BUILDINGS.length*Math.PI*2+0.5;
+    var mx=Math.cos(a)*R,my=Math.sin(a)*R*0.42;
+    var lvl=state.buildings[b.id],job=state.buildJobs[b.id];
+    ctx.fillStyle=job?"#ffd76a":"#6db3f2";
+    var s=R*0.10+lvl*R*0.016;
+    ctx.beginPath();ctx.arc(mx,my,s,0,6.29);ctx.fill();
+    ctx.fillStyle="#0a1830";ctx.font="900 "+Math.max(10,s*0.95)+"px Nunito, sans-serif";ctx.textAlign="center";
+    ctx.fillText(String(lvl),mx,my+s*0.36);
+  });
+  /* Kern */
+  var cg=ctx.createRadialGradient(-R*0.08,-R*0.1,R*0.03,0,0,R*0.34);
+  cg.addColorStop(0,"#ffffff");cg.addColorStop(0.45,"#9be9ff");cg.addColorStop(1,"#2a6fb8");
+  ctx.fillStyle=cg;ctx.beginPath();ctx.arc(0,0,R*0.30,0,6.29);ctx.fill();
+  ctx.strokeStyle="rgba(160,220,255,.8)";ctx.lineWidth=3;
+  ctx.beginPath();ctx.moveTo(0,-R*0.30);ctx.lineTo(0,-R*0.62);ctx.stroke();
+  ctx.fillStyle="#ffb347";ctx.beginPath();ctx.arc(0,-R*0.66,R*0.045+Math.sin(animTime*3)*1.5,0,6.29);ctx.fill();
+  ctx.restore();
+  label("Station Plejadenlicht · Kommandozentrale Stufe "+state.buildings.kommando,cx,26,13.5);
+  var away=activeShips().length;
+  if(away)label(away+" Schiff(e) im Einsatz",cx,47,12.5,"#ffd9a0");
+  /* Angedockte Schiffe */
+  var docked=SHIP_DEFS.filter(function(d){return state.ships[d.id].owned&&state.ships[d.id].status==="docked";});
+  var dockAngles=[0.5,1.25,2.0,2.75];
+  docked.forEach(function(d,i){
+    var a=dockAngles[i%dockAngles.length]+Math.sin(animTime*0.3+i)*0.04;
+    var x=cx+Math.cos(a)*R*1.28,y=cy+Math.sin(a)*R*0.78+Math.sin(animTime*1.3+i*2)*3;
+    drawShipShape(x,y,0.85,d.color,Math.sin(animTime+i)*0.08);
+    label(d.name,clamp(x,58,W-58),y+30,12,"#cfe7ff");
+  });
+}
+function galaxyXY(s,W,H){
+  var scale=Math.min((W-70)/1000,(H-70)/1000);
+  return {x:(W-1000*scale)/2+s.x*scale,y:(H-1000*scale)/2+s.y*scale};
+}
+function shipGalaxyPos(ship,W,H){
+  var m=ship.mission;if(!m)return null;
+  var home=galaxyXY(state.systems[0],W,H),target=galaxyXY(systemById(m.systemId),W,H);
+  var t=now(),frac;
+  if(ship.status==="outbound")frac=clamp((t-m.departAt)/Math.max(1,m.arriveAt-m.departAt),0,1);
+  else if(ship.status==="returning")frac=1-clamp((t-m.returnStartAt)/Math.max(1,m.returnEndAt-m.returnStartAt),0,1);
+  else frac=1;
+  return {x:home.x+(target.x-home.x)*frac,y:home.y+(target.y-home.y)*frac,home:home,target:target};
+}
+function drawGalaxy(W,H){
+  drawBg(W,H);
+  var home=state.systems[0],hp=galaxyXY(home,W,H);
+  /* Fluglinien */
+  activeShips().forEach(function(ship){
+    if(ship.status==="repairing")return;
+    var pos=shipGalaxyPos(ship,W,H);if(!pos)return;
+    ctx.beginPath();ctx.moveTo(pos.home.x,pos.home.y);ctx.lineTo(pos.target.x,pos.target.y);
+    ctx.strokeStyle="rgba(140,240,255,.45)";ctx.lineWidth=1.6;ctx.setLineDash([4,6]);ctx.stroke();ctx.setLineDash([]);
+  });
+  state.systems.forEach(function(s){
+    var p=galaxyXY(s,W,H);
+    var col=s.home?"#8df0ff":s.tier>=4?"#ff9a8a":s.tier>=3?"#ffd9a0":"#cfe7ff";
+    var rg=ctx.createRadialGradient(p.x,p.y,0,p.x,p.y,26);
+    rg.addColorStop(0,col);rg.addColorStop(0.25,"rgba(160,210,255,.35)");rg.addColorStop(1,"rgba(160,210,255,0)");
+    ctx.fillStyle=rg;ctx.beginPath();ctx.arc(p.x,p.y,26,0,6.29);ctx.fill();
+    ctx.fillStyle=col;ctx.beginPath();ctx.arc(p.x,p.y,s.home?8:6,0,6.29);ctx.fill();
+    if(s.id===ui.systemId){
+      ctx.strokeStyle="#8df0ff";ctx.lineWidth=2.4;
+      ctx.beginPath();ctx.arc(p.x,p.y,14+Math.sin(animTime*3.2)*2.5,0,6.29);ctx.stroke();
+    }
+    label(s.name+(s.home?" (Station)":""),p.x,p.y+24,12.5,s.id===ui.systemId?"#ffffff":"rgba(207,231,255,.9)");
+    if(!s.home)label("Stufe "+s.tier,p.x,p.y-16,11,"rgba(255,217,160,.9)");
+  });
+  activeShips().forEach(function(ship){
+    if(ship.status==="repairing")return;
+    var pos=shipGalaxyPos(ship,W,H);if(!pos)return;
+    drawShipShape(pos.x,pos.y-14,0.55,shipDef(ship.id).color,0);
+  });
+  label("Tippe ein System an",W/2,24,13,"rgba(185,210,242,.95)");
+}
+function nodeXY(node,W,H){
+  var cx=W/2,cy=H/2;
+  var rx=Math.min(W/2-56,H*0.92)*node.radius+40;
+  var ry=Math.min(rx*0.52,H/2-58);
+  return {x:cx+Math.cos(node.angle)*rx,y:cy+Math.sin(node.angle)*ry,cx:cx,cy:cy,rx:rx,ry:ry};
+}
+function drawSystem(W,H){
+  drawBg(W,H);
+  var sys=systemById(ui.systemId),cx=W/2,cy=H/2;
+  /* Umlaufbahnen */
+  sys.nodes.forEach(function(n){
+    var p=nodeXY(n,W,H);
+    ctx.beginPath();ctx.ellipse(cx,cy,p.rx,p.ry,0,0,6.29);
+    ctx.strokeStyle="rgba(150,190,255,.16)";ctx.lineWidth=1.2;ctx.stroke();
+  });
+  /* Stern */
+  var starR=Math.min(W,H)*0.062;
+  var rg=ctx.createRadialGradient(cx,cy,0,cx,cy,starR*4.2);
+  rg.addColorStop(0,"rgba(255,215,106,.9)");rg.addColorStop(0.35,"rgba(255,190,80,.3)");rg.addColorStop(1,"rgba(255,190,80,0)");
+  ctx.fillStyle=rg;ctx.beginPath();ctx.arc(cx,cy,starR*4.2,0,6.29);ctx.fill();
+  ctx.fillStyle="#ffd76a";ctx.beginPath();ctx.arc(cx,cy,starR,0,6.29);ctx.fill();
+  label(sys.name,cx,cy+starR+20,14);
+  if(sys.home){
+    ctx.strokeStyle="rgba(141,240,255,.95)";ctx.lineWidth=4;
+    ctx.beginPath();ctx.ellipse(cx,cy-starR*2.1,starR*1.5,starR*0.55,0,0,6.29);ctx.stroke();
+    label("Deine Station",cx,cy-starR*2.1-starR*0.9,11.5,"#8df0ff");
+  }
+  var t=now();
+  sys.nodes.forEach(function(node){
+    var p=nodeXY(node,W,H);
+    var gone=(node.kind==="enemy"&&node.respawnAt>t)||(node.kind==="planet"&&node.cooldownAt>t);
+    ctx.globalAlpha=gone?0.35:1;
+    if(node.kind==="enemy"){
+      ctx.fillStyle="#ff6b5c";
+      ctx.beginPath();ctx.moveTo(p.x+17,p.y);ctx.lineTo(p.x-13,p.y-11);ctx.lineTo(p.x-7,p.y);ctx.lineTo(p.x-13,p.y+11);ctx.closePath();ctx.fill();
+      ctx.fillStyle="#ffd0c8";ctx.beginPath();ctx.arc(p.x+2,p.y,4,0,6.29);ctx.fill();
+      label(node.name+" · "+node.power,p.x,p.y+30,12,"#ffb0a0");
+    }else if(node.kind==="mine"){
+      var rng=mulberry32(node.seed);
+      for(var i=0;i<7;i++){
+        var ax=p.x+(rng()-0.5)*44,ay=p.y+(rng()-0.5)*30,ar=4+rng()*8;
+        ctx.fillStyle=i%2?"#a8845c":"#c8a878";
+        ctx.beginPath();ctx.arc(ax,ay,ar,0,6.29);ctx.fill();
+        ctx.fillStyle=RES[node.res].color;
+        ctx.save();ctx.translate(ax,ay-ar*0.4);ctx.rotate(0.78);
+        ctx.fillRect(-2.5,-2.5,5,5);ctx.restore();
+      }
+      label(RES[node.res].name+" · "+fmt(node.amount),p.x,p.y+32,12,"#ffe08a");
+    }else{
+      var pr=17;
+      var pg=ctx.createRadialGradient(p.x-pr*0.4,p.y-pr*0.4,pr*0.1,p.x,p.y,pr*1.15);
+      pg.addColorStop(0,node.cols[0]);pg.addColorStop(1,node.cols[1]);
+      ctx.fillStyle=pg;ctx.beginPath();ctx.arc(p.x,p.y,pr,0,6.29);ctx.fill();
+      label(node.name,p.x,p.y+32,12,"#a8f0ff");
+    }
+    ctx.globalAlpha=1;
+    if(ui.nodeId===node.id){
+      ctx.strokeStyle="#8df0ff";ctx.lineWidth=2.4;
+      ctx.beginPath();ctx.arc(p.x,p.y,27+Math.sin(animTime*3.2)*2.5,0,6.29);ctx.stroke();
+    }
+  });
+  /* Schiffe in diesem System */
+  activeShips().forEach(function(ship){
+    var m=ship.mission;if(!m||m.systemId!==sys.id)return;
+    var node=nodeById(sys,m.nodeId),p=nodeXY(node,W,H);
+    var sx,sy;
+    if(ship.status==="outbound"){
+      var f=clamp((t-m.departAt)/Math.max(1,m.arriveAt-m.departAt),0,1);
+      sx=cx+(p.x-cx)*f;sy=cy+(p.y-cy)*f-24;
+    }else if(ship.status==="returning"){
+      var f2=clamp((t-m.returnStartAt)/Math.max(1,m.returnEndAt-m.returnStartAt),0,1);
+      sx=p.x+(cx-p.x)*f2;sy=p.y+(cy-p.y)*f2-24;
+    }else{
+      sx=p.x-38;sy=p.y-20+Math.sin(animTime*2)*3;
+      if(ship.status==="battle"){
+        /* Laser */
+        for(var i=0;i<3;i++){
+          var flick=Math.sin(animTime*22+i*2.1)>-0.2;
+          if(!flick)continue;
+          ctx.strokeStyle=i%2?"rgba(255,110,90,.95)":"rgba(141,240,255,.95)";
+          ctx.lineWidth=2.2;
+          ctx.beginPath();
+          ctx.moveTo(i%2?p.x:sx+16,i%2?p.y:sy+(i-1)*5);
+          ctx.lineTo(i%2?sx+10:p.x,i%2?sy+(i-1)*6:p.y+(i-1)*5);
+          ctx.stroke();
+        }
+        if(Math.sin(animTime*9)>0.55){
+          ctx.fillStyle="rgba(255,200,90,.95)";
+          ctx.beginPath();ctx.arc(p.x+(Math.sin(animTime*31)*10),p.y+(Math.cos(animTime*27)*7),7,0,6.29);ctx.fill();
+        }
+        label("KAMPF!",p.x,p.y-40,14,"#ffb0a0");
+      }else if(ship.status==="mining"){
+        ctx.strokeStyle="rgba(255,224,138,.9)";ctx.lineWidth=2.4;
+        ctx.beginPath();ctx.moveTo(sx+14,sy+4);ctx.lineTo(p.x,p.y);ctx.stroke();
+        label("Abbau läuft",p.x,p.y-40,12.5,"#ffe08a");
+      }else if(ship.status==="scanning"){
+        ctx.strokeStyle="rgba(141,240,255,"+(0.4+0.4*Math.sin(animTime*4))+")";ctx.lineWidth=2;
+        ctx.beginPath();ctx.arc(p.x,p.y,24+((animTime*26)%22),0,6.29);ctx.stroke();
+        label("Forschung läuft",p.x,p.y-40,12.5,"#a8f0ff");
+      }
+    }
+    drawShipShape(sx,sy,0.8,shipDef(ship.id).color,0);
+    label(shipDef(ship.id).name,sx,sy-22,11.5,"#ffffff");
+  });
+}
+function drawFleet(W,H){
+  drawBg(W,H);
+  var owned=SHIP_DEFS.filter(function(d){return state.ships[d.id].owned;});
+  owned.forEach(function(d,i){
+    var ship=state.ships[d.id];
+    var x=W*(i+0.5)/owned.length;
+    var y=H*0.46+Math.sin(animTime*1.2+i*1.7)*6;
+    var s=clamp(W/owned.length/190,0.8,1.7);
+    drawShipShape(x,y,s,d.color,Math.sin(animTime+i)*0.05);
+    label(d.name,x,y+58*s,14);
+    label("Level "+ship.level+" · Stärke "+shipPower(ship),x,y+58*s+19,12,"#b9d2f2");
+    var pct=clamp(ship.hull/shipMaxHull(ship),0,1);
+    ctx.fillStyle="rgba(255,255,255,.15)";
+    ctx.fillRect(x-52,y+58*s+28,104,8);
+    ctx.fillStyle=pct<0.45?"#ff7a5c":"#3fd97a";
+    ctx.fillRect(x-52,y+58*s+28,104*pct,8);
+    if(ship.status!=="docked")label(shipStatusText(ship).split("·")[0],x,y+58*s+54,11.5,"#ffd9a0");
+  });
+  label("Deine Flotte",W/2,26,14,"rgba(185,210,242,.95)");
+}
+function draw(){
+  animTime+=1/60;
+  var W=viewW,H=viewH;
+  if(ui.tab==="galaxie"){if(ui.view==="system")drawSystem(W,H);else drawGalaxy(W,H);}
+  else if(ui.tab==="flotte")drawFleet(W,H);
+  else drawStation(W,H);
+  requestAnimationFrame(draw);
+}
+
+/* ================= Eingaben & Start ================= */
+canvas.addEventListener("pointerdown",function(e){
+  var rect=canvas.getBoundingClientRect();
+  var mx=e.clientX-rect.left,my=e.clientY-rect.top,W=rect.width,H=rect.height;
+  if(ui.tab!=="galaxie")return;
+  if(ui.view!=="system"){
+    var best=null,bestD=58;
+    state.systems.forEach(function(s){
+      var p=galaxyXY(s,W,H),d=Math.hypot(p.x-mx,p.y-my);
+      if(d<bestD){bestD=d;best=s;}
+    });
+    if(best){
+      ui.systemId=best.id;ui.view="system";ui.nodeId=null;
+      beep(700,0.07);refresh();
+    }
+  }else{
+    var sys=systemById(ui.systemId),bestNode=null,bestD2=62;
+    sys.nodes.forEach(function(n){
+      var p=nodeXY(n,W,H),d=Math.hypot(p.x-mx,p.y-my);
+      if(d<bestD2){bestD2=d;bestNode=n;}
+    });
+    if(bestNode){
+      ui.nodeId=bestNode.id;beep(700,0.07);refresh();
+      var cards=panel.querySelectorAll(".card");
+      /* zur Zielkarte scrollen */
+      var idx=sys.nodes.indexOf(bestNode);
+      if(cards[idx])cards[idx].scrollIntoView({behavior:"smooth",block:"center"});
+    }
+  }
+});
+document.querySelectorAll("#tabs button").forEach(function(b){
+  b.addEventListener("click",function(){
+    ui.tab=b.getAttribute("data-tab");
+    if(ui.tab==="galaxie"&&ui.view!=="system")ui.view="galaxy";
+    beep(520,0.07);refresh();
+  });
+});
+document.getElementById("btnHelp").addEventListener("click",function(){
+  document.getElementById("help").classList.add("on");
+});
+document.getElementById("helpClose").addEventListener("click",function(){
+  document.getElementById("help").classList.remove("on");beep(660,0.1);
+});
+document.getElementById("btnSound").addEventListener("click",function(){
+  ui.sound=!ui.sound;
+  this.textContent="Ton: "+(ui.sound?"an":"aus");
+  if(ui.sound)beep(660,0.1);
+});
+var resetArmed=false,resetTimer=null;
+document.getElementById("btnReset").addEventListener("click",function(){
+  if(!resetArmed){
+    resetArmed=true;this.textContent="Wirklich alles löschen? Nochmal tippen";
+    var btn=this;
+    resetTimer=setTimeout(function(){resetArmed=false;btn.textContent="Spielstand zurücksetzen";},4000);
+    return;
+  }
+  clearTimeout(resetTimer);resetArmed=false;
+  this.textContent="Spielstand zurücksetzen";
+  try{localStorage.removeItem(SAVE_KEY);}catch(e){}
+  state=newState();ui.tab="station";ui.view="station";ui.systemId=0;ui.nodeId=null;
+  save();refresh();
+  toast("Neues Spiel gestartet. Willkommen zurück, Kommandant!");
+});
+
+/* Sekundentakt: Timer, Countdowns, HUD */
+var lastHudSecond=0;
+setInterval(function(){
+  var changed=processTimers();
+  var t=now();
+  /* Countdown-Texte aktualisieren, ohne das Panel neu zu bauen */
+  document.querySelectorAll("[data-until]").forEach(function(el){
+    el.textContent=fmtTime(parseInt(el.getAttribute("data-until"),10)-t);
+  });
+  if(!changed&&t-lastHudSecond>1000){
+    lastHudSecond=t;
+    renderHud();renderHint();renderTabs();
+    /* Panel gelegentlich auffrischen, damit Zeiten/Vorräte stimmen –
+       aber nicht, während ein Auswahlfeld benutzt wird */
+    var active=document.activeElement;
+    if(!(active&&active.tagName==="SELECT")&&activeShips().length)renderPanel();
+  }
+  save();
+},500);
+
+state=load()||newState();
+resize();
+processTimers();
+refresh();
+requestAnimationFrame(draw);
+if(!localStorage.getItem(SAVE_KEY+"-seen")){
+  document.getElementById("help").classList.add("on");
+  try{localStorage.setItem(SAVE_KEY+"-seen","1");}catch(e){}
+}
+save();
+})();
+</script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));}</script>
+</body>
+</html>
